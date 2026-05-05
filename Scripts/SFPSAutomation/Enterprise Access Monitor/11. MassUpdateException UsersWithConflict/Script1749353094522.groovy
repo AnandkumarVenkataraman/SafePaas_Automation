@@ -17,6 +17,7 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import com.kms.katalon.core.util.KeywordUtil
 
 WebUI.openBrowser('')
 
@@ -497,5 +498,5 @@ WebUI.verifyElementClickable(findTestObject('Object Repository/deba1/MaasUpdateE
 WebUI.enhancedClick(findTestObject('Object Repository/deba1/MaasUpdateException_UsersWithConflict/Page_Manage Exception/a_Approved'))
 
 WebUI.scrollToPosition(0, 0)
-
+WebUI.delay(2)
 WebUI.closeBrowser()
