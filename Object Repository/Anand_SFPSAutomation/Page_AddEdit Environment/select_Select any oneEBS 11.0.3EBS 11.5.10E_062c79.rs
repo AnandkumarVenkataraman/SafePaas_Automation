@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Select any oneEBS 11.0.3EBS 11.5.10E_062c79</name>
+   <tag></tag>
+   <elementGuidId>7c7a1057-6a4b-4ccb-abc3-f0f93bf234d7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#P13_APP_TYPE_VERSION_ID</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P13_APP_TYPE_VERSION_ID']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;App Type Version (Value Required)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>cddde9c9-b709-466d-a2be-47812442d33f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P13_APP_TYPE_VERSION_ID</value>
+      <webElementGuid>836c3344-d919-472b-a45b-d51e55b13753</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P13_APP_TYPE_VERSION_ID</value>
+      <webElementGuid>c1654c3f-875a-4b09-95c4-0143b2c5192d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>e34fd924-6351-4dce-9e70-30f2bee89c85</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>193470d6-ae9a-40dc-ac37-ff438dcdd934</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>33fc33aa-887a-4b6f-9470-ac02a5f644c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select any one
+EBS 11.0.3EBS 11.5.10EBS 11.5.7EBS 11.5.8EBS 11.5.9EBS R12.1EBS R12.2</value>
+      <webElementGuid>c135deb5-11b4-4aa3-b9a8-849dc2a1bdf0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P13_APP_TYPE_VERSION_ID&quot;)</value>
+      <webElementGuid>2a991ec7-c22a-4a89-92e4-4f7e542b1906</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P13_APP_TYPE_VERSION_ID']</value>
+      <webElementGuid>e6cf74f0-9065-4b36-83d2-67b0b0348576</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P13_APP_TYPE_VERSION_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>774fbf13-2b77-467a-b858-bb17753c2b3e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[3]/following::select[1]</value>
+      <webElementGuid>b6018509-df6c-4e00-a3ff-a1cc94e7886d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Description'])[1]/preceding::select[1]</value>
+      <webElementGuid>bd704d68-8696-4534-8eb1-f7ea52db5d8c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div[2]/div/select</value>
+      <webElementGuid>2de5b14c-eb2e-468a-8c21-3951faec8807</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P13_APP_TYPE_VERSION_ID' and @name = 'P13_APP_TYPE_VERSION_ID' and (text() = 'Select any one
+EBS 11.0.3EBS 11.5.10EBS 11.5.7EBS 11.5.8EBS 11.5.9EBS R12.1EBS R12.2' or . = 'Select any one
+EBS 11.0.3EBS 11.5.10EBS 11.5.7EBS 11.5.8EBS 11.5.9EBS R12.1EBS R12.2')]</value>
+      <webElementGuid>a5e3aa42-39b6-4bb2-905f-0856617d10bd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

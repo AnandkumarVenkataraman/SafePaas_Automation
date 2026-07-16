@@ -22,7 +22,8 @@ import java.util.Date as Date
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import com.kms.katalon.core.util.KeywordUtil
-
+try
+{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -57,34 +58,3 @@ WebUI.acceptAlert(FailureHandling.OPTIONAL)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Certification Configuration/a_Inbox'))
 WebUI.acceptAlert(FailureHandling.OPTIONAL)
 WebUI.closeBrowser()
-
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Manage Risk Levels/select_Environment_P0_ENVIRONMENT'),
-//	'7408', true)
-//
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Manage Risk Levels/select_Environment_P0_ENVIRONMENT'),
-//	'9028', true)
-
-//WebUI.selectOptionByIndex(findTestObject('Object Repository/Page_Manage Risk Levels/select_Environment_P0_ENVIRONMENT'),
-//	0)
-
-//WebUI.enhancedClick(findTestObject('Object Repository/Page_Manage Risk Levels/a_Assign EACM Roles_a-TreeView-label'))
-//
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Certification Configuration/select_Environment_P41_ENVIRONMENT_AG'),
-//	'9028', true)
-//
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Certification Configuration/select_Environment_P41_ENVIRONMENT_AG'),
-//	'5888', true)
-//
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Certification Configuration/select_Environment_P41_ENVIRONMENT_AG'),
-//	'8028', true)
-//
-//WebUI.selectOptionByValue(findTestObject('Object Repository/Page_Certification Configuration/select_Environment_P41_ENVIRONMENT_AG'),
-////	'7408', true)
-//
-//WebUI.enhancedClick(findTestObject('Object Repository/Page_Certification Configuration/span'))
-//
-//WebUI.enhancedClick(findTestObject('Object Repository/Page_Certification Configuration/span_1'))
-//
-//WebUI.enhancedClick(findTestObject('Object Repository/Page_Certification Configuration/span_2'))
-//
-//WebUI.enhancedClick(findTestObject('Object Repository/Page_Certification Configuration/a_Inbox_t-Button t-Button--icon t-Button--h_469732'))

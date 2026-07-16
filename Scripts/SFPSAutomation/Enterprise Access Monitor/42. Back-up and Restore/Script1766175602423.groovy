@@ -21,7 +21,9 @@ import org.openqa.selenium.Keys as Keys
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import java.util.Locale as Locale
-
+import com.kms.katalon.core.util.KeywordUtil
+try
+{
 // ===================== USER CONFIGURATION =====================
 
 // SOD creator (part 1)

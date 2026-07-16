@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Request &quot;Approve/Reject&quot; Option For &quot;Occurrence&quot; Type</description>
+   <name>1. MTP-565 Request Approve or Reject Option For Occurrence Type</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea894ad0-707a-46e4-8189-533875ebb97f</testCaseGuid>
+</TestCaseEntity>

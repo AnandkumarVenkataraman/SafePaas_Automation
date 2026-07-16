@@ -327,14 +327,14 @@
    <testCaseLink>
       <guid>180ae099-7d2d-4c1b-a407-6e0f95dd7435</guid>
       <isReuseDriver>false</isReuseDriver>
-      <isRun>false</isRun>
+      <isRun>true</isRun>
       <testCaseId>Test Cases/SFPSAutomation/Enterprise Access Monitor/44. Analytics - Reporting related to False Positive Filters is missing from EAM</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>9f298df1-2412-4f1b-953f-632e3ddb59d3</guid>
       <isReuseDriver>false</isReuseDriver>
-      <isRun>false</isRun>
+      <isRun>true</isRun>
       <testCaseId>Test Cases/SFPSAutomation/Enterprise Access Monitor/45. Path Exclusion</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
       <variableLink>

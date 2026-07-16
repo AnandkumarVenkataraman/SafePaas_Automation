@@ -17,7 +17,8 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil
-
+try
+{
 //Launch the SOD Review survey [at Violation Level] as Role-owner, and remediate
 WebUI.openBrowser('')
 WebUI.delay(5)

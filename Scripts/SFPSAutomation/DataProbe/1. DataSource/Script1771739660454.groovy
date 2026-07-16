@@ -67,5 +67,18 @@ WebUI.takeScreenshot()
 
 WebUI.back()
 
-//WebUI.callTestCase(findTestCase('SFPSAutomation/DataProbe/2. Manage Objects'), [:])
+//Start DTP-1210 - Verify multiple Datasource
+WebUI.selectOptionByIndex(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Data Source/select_- Select an Environment -Coupa_Env1E_011a7a'),
+	0)
+
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Data Source/select_- Select an Environment -Coupa_Env1E_011a7a'),
+	'SFTP_Env2', false)
+
+WebUI.delay(5)
+
+WebUI.selectOptionByIndex(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Data Source/select_- Select an Environment -Coupa_Env1E_011a7a'),
+	0)
+//End DTP-1210 - Verify multiple Datasource
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Data Source/a_Inbox'))
+
 WebUI.closeBrowser()

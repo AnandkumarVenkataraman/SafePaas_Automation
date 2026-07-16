@@ -16,4 +16,54 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
+import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
+try
+{
+WebUI.openBrowser('')
 
+WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
+
+WebUI.maximizeWindow()
+
+WebUI.setText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Login/input_Spring 2025_P101_COMPANY (10)'), 'KAT')
+
+WebUI.setText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Login/input_OR CONTINUE WITH_P101_USERNAME (10)'),
+	'ANANDBABU1')
+
+WebUI.setEncryptedText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Login/input_New_P101_PASSWORD (10)'),
+	'Ioqy8emDrxi5mkiNQATzxQ==')
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Login/button_Login (9)'))
+
+//Manage Roles
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_ProcessPaaS_a-TreeView-toggle (8)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_Rules Repository_a-TreeView-toggle (5)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_Object Repository_a-TreeView-toggle (1)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/a_Manage GRC Library Roles'))
+
+WebUI.setText(findTestObject('Object Repository/ARCPaaS/Page_Manage GRC Library Roles/input_Create_R487000088116872424_search_field'), 
+    'All_Access')
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Manage GRC Library Roles/button_Go'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Manage GRC Library Roles/img_All_Access_apex-edit-page'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_CreateEdit Role/button_Cancel'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Manage GRC Library Roles/button_Remove Filter'))
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Manage Hierarchy/a_Inbox'))
+
+//Assign Roles
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_ProcessPaaS_a-TreeView-toggle (9)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_Rules Repository_a-TreeView-toggle (6)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_Object Repository_a-TreeView-toggle (2)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/a_Assign GRC Library Roles'))
+
+WebUI.closeBrowser()

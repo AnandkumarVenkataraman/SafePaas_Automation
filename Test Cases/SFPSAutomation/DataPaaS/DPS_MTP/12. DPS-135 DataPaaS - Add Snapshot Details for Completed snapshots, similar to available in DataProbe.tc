@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Snapshot Details</description>
+   <name>12. DPS-135 DataPaaS - Add Snapshot Details for Completed snapshots, similar to available in DataProbe</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94538203-70e2-4619-9457-69c7feb69976</testCaseGuid>
+</TestCaseEntity>

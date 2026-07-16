@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>DataPaaS Verifications</description>
+   <name>5. DataPaaS Verifications</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>81b64ba7-ba59-44cd-b3ac-66b46e4e243b</testCaseGuid>
+</TestCaseEntity>

@@ -51,8 +51,22 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/button_concat(Search for , , Company Settin_672aab (1)'))
 
-WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/span_Licensed Application'))
+//SFP-1211
 
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/td_KATADMIN'), 'KATADMIN', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/td_08-JUN-26'), '08-JUN-26', FailureHandling.OPTIONAL)
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/span_Security Profile'), FailureHandling.OPTIONAL)
+WebUI.acceptAlert(FailureHandling.OPTIONAL)
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Session Setup/span_KATADMIN'), 'KATADMIN', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Session Setup/span_09-JUN-26'), '09-JUN-26', FailureHandling.OPTIONAL)
+
+//End SFP-1211
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/span_Licensed Application'))
+WebUI.acceptAlert(FailureHandling.OPTIONAL)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Licensed Application/span_Users'))
 WebUI.acceptAlert(FailureHandling.OPTIONAL)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Create Users/span_Users Access (1)'))
@@ -72,4 +86,3 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Home/a_Logout (19)'))
 
 WebUI.closeBrowser()
-

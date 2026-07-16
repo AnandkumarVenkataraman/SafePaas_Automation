@@ -17,7 +17,8 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
-
+try
+{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -44,7 +45,7 @@ WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/span_Ana
 WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Home/a_Process Management (2)'))
 
 WebUI.setText(findTestObject('Object Repository/ARCPaaS/Page_Process Management/input_Create_R22469000141520274_search_field'),
-	'RAE1')
+	'401k Process')
 
 WebUI.enhancedClick(findTestObject('Object Repository/ARCPaaS/Page_Process Management/button_Go'))
 

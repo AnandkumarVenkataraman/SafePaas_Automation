@@ -15,7 +15,7 @@
       <guid>2e7c03e0-14cc-4014-9355-3e766ed5b12e</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Old/New Test Case</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/Other/Old/New Test Case</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>

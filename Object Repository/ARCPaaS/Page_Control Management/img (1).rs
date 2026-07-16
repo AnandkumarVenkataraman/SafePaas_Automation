@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img (1)</name>
+   <tag></tag>
+   <elementGuidId>65cc1386-8372-4a0d-8d96-8f6eabe68d17</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a > img</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='30311304419084016_orig']/tbody/tr[2]/td/a/img</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;401k Control 401k Control Manual Active Y Information &amp; Communication Medium ANANDBABU1 27-05-2026 00:50:53 ANANDBABU1 27-05-2026 00:50:53&quot;i] >> internal:role=link</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>9a28387b-155c-46dc-8e1c-005c05d451c9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/i/edit_big.gif</value>
+      <webElementGuid>0d0a9a82-9e39-4bef-9478-4ca5b4b955f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;30311304419084016_orig&quot;)/tbody[1]/tr[2]/td[@class=&quot;u-tR&quot;]/a[1]/img[1]</value>
+      <webElementGuid>fd69e8a5-fbfa-4398-95f1-a5fb0772091f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='30311304419084016_orig']/tbody/tr[2]/td/a/img</value>
+      <webElementGuid>5045cdaf-ec49-42a6-872d-06dcfba7913d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a/img</value>
+      <webElementGuid>bd201d90-cd7c-47cd-a603-c4d2fe3d6047</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/i/edit_big.gif']</value>
+      <webElementGuid>45111788-203b-4461-8469-9a3af1e903e4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

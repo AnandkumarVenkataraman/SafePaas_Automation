@@ -18,7 +18,8 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil
 import com.kms.katalon.core.util.KeywordUtil
-
+try
+{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -55,6 +56,15 @@ WebUI.setText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User V
     'SODTST06022026055543')
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Violation Report/span_SODTST06022026050800'))
+
+//EAM-1786 - Violations by User report
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Violation/td_nobodylocalhost_1'),
+	'nobody@localhost', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Violation/a_Email Address'),
+	'Email Address', FailureHandling.OPTIONAL)
+
+//End EAM-1786
 
 WebUI.takeScreenshot()
 
@@ -98,6 +108,15 @@ WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation
 
 WebUI.selectOptionByIndex(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Aggregate Violation Report/select_Select any oneSODTST06022026050800SO_54c848'), 
     1)
+
+//EAM-1786 - Aggregate Violations by User report
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Violation/td_nobodylocalhost_1'),
+	'nobody@localhost', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Violation/a_Email Address'),
+	'Email Address', FailureHandling.OPTIONAL)
+
+//End EAM-1786
 
 WebUI.takeScreenshot()
 

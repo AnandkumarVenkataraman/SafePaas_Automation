@@ -21,7 +21,8 @@ import java.util.Date as Date
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
-
+//try
+//{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -44,8 +45,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 //Attributes
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Home/a_Manage Rules (8)'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Rules/select_Select any oneCoupa_Env1EBizApp_JDBC_743da1 (1)'),
-	'5888', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Rules/select_Select any oneCoupa_Env1EBizApp_JDBC_743da1 (1)'),
+	'EBizApp_JDBC_Env', false)
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Rules/button_Filter False - Positives (3)'))
 
@@ -71,8 +72,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 //Application Access Reports - all EAM Security objects
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Home/a_User Listing and access'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Listing/select_Select any oneCoupa_Env1EBizApp_JDBC_743da1'),
-	'5888', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Listing/select_Select any oneCoupa_Env1EBizApp_JDBC_743da1'),
+	'EBizApp_JDBC_Env', false)
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Listing/a_User Entry Access Listing (1)'))
 WebUI.delay(5)
@@ -83,32 +84,32 @@ WebUI.takeScreenshot()
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Entry Attribute Access Listing/a_Entry Listing (1)'))
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'21', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Concurrent Program', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'480', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Grant', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'481', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Role', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'482', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Function', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'483', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Menu', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'582', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Responsibility', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
-	'584', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/select_Select any oneResponsibilityMenuFunc_024d81 (1)'),
+	'Request Group', false)
 WebUI.delay(5)
 WebUI.takeScreenshot()
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Entry Listing/a_Entry Attributes (1)'))
@@ -144,8 +145,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Home/a_Manage Role Groups'))
 
-WebUI.selectOptionByValue(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Role Groups/select_Select any oneCoupa_Env1EBizApp_JDBC_73bea7'),
-	'5888', true)
+WebUI.selectOptionByLabel(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Role Groups/select_Select any oneCoupa_Env1EBizApp_JDBC_73bea7'),
+	'EBizApp_JDBC_Env', false)
 
 WebUI.selectOptionByIndex(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage Role Groups/select_Select any oneCoupa_Env1EBizApp_JDBC_73bea7'),
 	0)

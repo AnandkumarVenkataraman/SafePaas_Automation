@@ -19,7 +19,9 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import org.openqa.selenium.WebElement as WebElement
 import java.util.Arrays as Arrays
-
+import com.kms.katalon.core.util.KeywordUtil
+try
+{
 int T = 20
 
 def resolveCheckFromLabel = { WebElement lbl ->

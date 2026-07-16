@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>XLSX Upload</description>
+   <name>3. XLSX Upload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a3fddefd-ea4e-44f3-9c58-e20225155b24</testCaseGuid>
+</TestCaseEntity>

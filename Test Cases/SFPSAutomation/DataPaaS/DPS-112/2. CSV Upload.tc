@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>CSV Upload</description>
+   <name>2. CSV Upload</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c1a31e83-cba0-437e-9a2f-0ce58f1f8b1c</testCaseGuid>
+</TestCaseEntity>

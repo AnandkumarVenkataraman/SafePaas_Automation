@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select an Environment -Coupa_Env1E_011a7a</name>
+   <tag></tag>
+   <elementGuidId>a68b4e22-e72d-474e-8e7c-5e4e936268db</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P100_ENVIRONMENT']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P100_ENVIRONMENT</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Environment&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>e4316dba-813a-4eec-8c07-9cd6abc77fb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P100_ENVIRONMENT</value>
+      <webElementGuid>aeb13fc7-9d89-4ef9-bca2-0888b6a708af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P100_ENVIRONMENT</value>
+      <webElementGuid>49896c18-5850-4d80-ad29-a16a0e62cd74</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>d5c52d40-3729-4782-9ee7-38b5f691b0e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>838fb083-9698-4713-9aa3-5837eb94ac97</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>02854f16-d22a-41bd-bfbb-d0f0f7e72e81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-action</name>
+      <type>Main</type>
+      <value>a-submit?request=P100_ENVIRONMENT</value>
+      <webElementGuid>4a69862c-8b3f-41e3-9905-5f0f85341b5d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select an Environment -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBizApp_New
+EBiz_SFTP
+OS_IDM_Copy
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+WorkDayEnv_1
+WorkDay_NewEnv
+Y_DEV_OS_ENV_Copy
+Z_AutoKAT
+Z_Azure
+Z_DPS112_Env2
+Z_DPS112_IDS
+Z_EBS_XRef1
+Z_Hybris_Env
+</value>
+      <webElementGuid>5d2647ab-3aa0-4784-9365-9e5f3a8a624a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P100_ENVIRONMENT&quot;)</value>
+      <webElementGuid>8edada3c-7df2-4d50-b25d-ea47082f2078</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P100_ENVIRONMENT']</value>
+      <webElementGuid>ba2c8a27-7f61-44a7-87b9-3fd049d34d71</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P100_ENVIRONMENT_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>9424fa50-7be0-469d-b34d-5bd6c6782cc2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Environment'])[1]/following::select[1]</value>
+      <webElementGuid>78b8a434-c1a1-41c3-bea2-2c394598f591</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Breadcrumb'])[1]/following::select[1]</value>
+      <webElementGuid>2be18997-d7c9-4a3d-b603-8f3e504449cd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='App Type Version'])[1]/preceding::select[1]</value>
+      <webElementGuid>53f093d2-9556-437e-a6b8-b86839833bb5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBS R12.2'])[1]/preceding::select[1]</value>
+      <webElementGuid>a9b49147-0faa-4e4b-8257-062b00c99f80</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>50d63230-2f25-4ed6-91d2-1cea365ee93c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P100_ENVIRONMENT' and @name = 'P100_ENVIRONMENT' and (text() = '- Select an Environment -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBizApp_New
+EBiz_SFTP
+OS_IDM_Copy
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+WorkDayEnv_1
+WorkDay_NewEnv
+Y_DEV_OS_ENV_Copy
+Z_AutoKAT
+Z_Azure
+Z_DPS112_Env2
+Z_DPS112_IDS
+Z_EBS_XRef1
+Z_Hybris_Env
+' or . = '- Select an Environment -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBizApp_New
+EBiz_SFTP
+OS_IDM_Copy
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+WorkDayEnv_1
+WorkDay_NewEnv
+Y_DEV_OS_ENV_Copy
+Z_AutoKAT
+Z_Azure
+Z_DPS112_Env2
+Z_DPS112_IDS
+Z_EBS_XRef1
+Z_Hybris_Env
+')]</value>
+      <webElementGuid>6c071b61-9d74-471b-9216-46f112f930fe</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

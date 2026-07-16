@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Env. Deletion</description>
+   <name>13. Env. Deletion</name>
+   <tag>Administration</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8468beda-95b8-4120-a687-f10408f146a9</testCaseGuid>
+</TestCaseEntity>

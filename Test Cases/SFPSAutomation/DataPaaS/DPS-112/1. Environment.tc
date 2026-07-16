@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Environment</description>
+   <name>1. Environment</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b2018cd5-28e5-454c-9adb-8aae2df70d58</testCaseGuid>
+</TestCaseEntity>

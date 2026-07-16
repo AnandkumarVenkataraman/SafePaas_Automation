@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select any one -NAMEDISPLAY_NAMEDE_6a3233</name>
+   <tag></tag>
+   <elementGuidId>c267aac5-b150-4307-9567-3a73da9329b5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P23_COLUMN']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P23_COLUMN</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Column&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>6edc3395-c470-4eb6-9cc4-7a176bf460e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P23_COLUMN</value>
+      <webElementGuid>fec787c2-250a-4140-a99a-1fb4afb2d338</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P23_COLUMN</value>
+      <webElementGuid>6fec6994-ee67-45a5-a449-a3ae6b562ceb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>392962e4-bc1e-468f-8668-308f941b04c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>98e16a3c-698e-45ca-b304-c3387f6adc7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>34877d23-ebac-43e0-817d-f0a6ebf9e97b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select any one -
+NAME
+DISPLAY_NAME
+DESCRIPTION
+KEY
+ACTIVE
+ENTRY_TYPE_ID
+Effective_Date
+</value>
+      <webElementGuid>42c2780b-1d8d-473c-9410-63b123e9d096</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P23_COLUMN&quot;)</value>
+      <webElementGuid>1332b53c-380e-436a-94e5-e09843dc8414</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_Transformation Rule/iframe</value>
+      <webElementGuid>f264fbde-6490-4532-b2c0-b1efd9ce07a1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P23_COLUMN']</value>
+      <webElementGuid>c0c11f6a-ca28-4a37-ae33-2752c0bd4033</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P23_COLUMN_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>f8938cad-a7ed-49ba-86dd-5ccf9767b43e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Column'])[1]/following::select[1]</value>
+      <webElementGuid>868b81d4-f2cd-430c-9f85-10f798ae59d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Rule Type'])[1]/following::select[2]</value>
+      <webElementGuid>c4735af8-28b2-46e2-b23f-b844dcf3e707</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='New Transformation Item'])[1]/preceding::select[1]</value>
+      <webElementGuid>a63951e8-7c42-4c86-9455-2004419c511b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Type (FC)'])[1]/preceding::select[1]</value>
+      <webElementGuid>a74d3a59-c679-4f12-b864-93930a3f2031</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/div/select</value>
+      <webElementGuid>34d772d4-ea7e-4c20-9808-06d34a70fc9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P23_COLUMN' and @name = 'P23_COLUMN' and (text() = '- Select any one -
+NAME
+DISPLAY_NAME
+DESCRIPTION
+KEY
+ACTIVE
+ENTRY_TYPE_ID
+Effective_Date
+' or . = '- Select any one -
+NAME
+DISPLAY_NAME
+DESCRIPTION
+KEY
+ACTIVE
+ENTRY_TYPE_ID
+Effective_Date
+')]</value>
+      <webElementGuid>37a094d3-bd1e-48f8-8058-f7c6e97b36de</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

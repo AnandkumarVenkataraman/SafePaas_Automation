@@ -22,7 +22,8 @@ import java.util.Date as Date
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
-
+try
+{
 //Verify Map Roles for an EBS Env.
 WebUI.openBrowser('')
 
@@ -58,4 +59,3 @@ WebUI.selectOptionByIndex(findTestObject('Object Repository/Page_Manage Access G
 WebUI.enhancedClick(findTestObject('Object Repository/Page_Manage Access Groups/a_Inbox'))
 
 WebUI.closeBrowser()
-

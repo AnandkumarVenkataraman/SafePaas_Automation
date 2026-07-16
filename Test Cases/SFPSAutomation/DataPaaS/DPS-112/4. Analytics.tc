@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Analytics</description>
+   <name>4. Analytics</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>648c9051-c92f-4b20-a71e-27bda927acba</testCaseGuid>
+</TestCaseEntity>

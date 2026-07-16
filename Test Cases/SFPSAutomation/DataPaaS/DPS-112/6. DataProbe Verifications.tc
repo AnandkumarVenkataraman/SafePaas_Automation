@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>DataProbe Verifications</description>
+   <name>6. DataProbe Verifications</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>308b7b7f-d12f-4ae0-9de3-2a699da52cfb</testCaseGuid>
+</TestCaseEntity>

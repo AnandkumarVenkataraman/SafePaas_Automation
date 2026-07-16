@@ -267,14 +267,28 @@
       <guid>1c2461c8-3b96-49fc-a94a-71da2d85c3f7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/11. Snapshot Details</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/11. Manage Snapshot</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>ffcc8cbb-ed99-4647-a82f-6e7d8d8ee63a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/12. DPS-135 DataPaaS - Add Snapshot Details for Completed snapshots, similar to available in DataProbe</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>fbc0e1ef-9c85-41d0-84be-48d25cb36e85</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/12. Synchronization</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/13. Synchronization</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>10303de1-cdca-42dd-8aee-4e0318c6f8ee</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Manage Monitors/1. MTP-565 Request Approve or Reject Option For Occurrence Type</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>summary_View column reference (click to expand)</name>
+   <tag></tag>
+   <elementGuidId>aca83175-85b6-4768-a50b-4ebf0f21ba79</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>summary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='R364412100907193229']/details/summary</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;View column reference (click to expand)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>summary</value>
+      <webElementGuid>9295c6ce-3f74-476b-84f8-c08cd58e5664</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>View column reference (click to expand)</value>
+      <webElementGuid>4f36a182-f480-4993-b3af-b20ccbd14c6b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;R364412100907193229&quot;)/details[1]/summary[1]</value>
+      <webElementGuid>64a716fa-c0e6-4c68-af26-fd791a59db3e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='R364412100907193229']/details/summary</value>
+      <webElementGuid>d4d20dea-1afc-4d3c-8f8c-ad32a542bb0d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='colon ( : ) as delimiter'])[1]/following::summary[1]</value>
+      <webElementGuid>95550792-bc45-4aa9-b71d-afec36005c1a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Column'])[1]/preceding::summary[1]</value>
+      <webElementGuid>68e4cc43-48f0-42ce-863a-5d0fbc081870</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Required'])[1]/preceding::summary[1]</value>
+      <webElementGuid>1133032e-5b15-442b-b402-f9a7e813cbcc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='View column reference (click to expand)']/parent::*</value>
+      <webElementGuid>b4a470ab-073c-4eed-8d4f-73d1a948be58</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//summary</value>
+      <webElementGuid>b32e37a6-8738-4dc9-9c37-28034197cd70</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//summary[(text() = 'View column reference (click to expand)' or . = 'View column reference (click to expand)')]</value>
+      <webElementGuid>86b5a69d-937b-4a33-8803-547fa01ca985</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
