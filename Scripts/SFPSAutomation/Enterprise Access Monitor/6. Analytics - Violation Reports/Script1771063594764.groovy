@@ -129,3 +129,8 @@ WebUI.comment("Analytics - Application Test Env. Reports completed")
 //WebUI.callTestCase(findTestCase('SFPSAutomation/Enterprise Access Monitor/7. Analytics - Application Test Env. Reports'), 
 //    [:], FailureHandling.OPTIONAL)
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

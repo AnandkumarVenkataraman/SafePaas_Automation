@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_YesNo</name>
+   <tag></tag>
+   <elementGuidId>6167f329-2841-46fb-9f64-f5da4a90c01d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P303_MY_ISSUES']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P303_MY_ISSUES</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;My Issues&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>353469f9-e2dd-4717-94d2-252f14a95afd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>f5326534-ef37-49bc-8286-eb937fa94e4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P303_MY_ISSUES</value>
+      <webElementGuid>0f71d26a-a2e5-496f-8a03-9d34b2a2ac9a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P303_MY_ISSUES</value>
+      <webElementGuid>526c65b5-e302-4194-bfd4-bc2705255d2b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>yes_no</value>
+      <webElementGuid>ba04dafb-86a3-4294-86cb-9a629e2b4447</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Yes
+No
+</value>
+      <webElementGuid>d45307cd-878c-488c-9b26-08eab93ab9c2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P303_MY_ISSUES&quot;)</value>
+      <webElementGuid>2d88d0e0-0c85-4d39-896a-59c3f72bc970</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P303_MY_ISSUES']</value>
+      <webElementGuid>adc8262b-720e-4910-b5f4-1c8624ab3f7e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P303_MY_ISSUES_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>dd6c40db-a17b-4ee8-a08b-fa69894a1413</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My Issues'])[1]/following::select[1]</value>
+      <webElementGuid>56489c96-257d-4ad3-97b9-ee239e082507</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filters'])[1]/following::select[1]</value>
+      <webElementGuid>98bb3b46-2b8c-4246-93cf-9177375c91a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Issues'])[3]/preceding::select[1]</value>
+      <webElementGuid>b0f46b90-fefa-473d-977e-04f838118de3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Create Issue'])[1]/preceding::select[1]</value>
+      <webElementGuid>6482e5a5-cc25-4fe7-932f-2606593e1bbe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>dcb3b794-fe57-4143-bb75-ce57a975f23c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P303_MY_ISSUES' and @name = 'P303_MY_ISSUES' and (text() = 'Yes
+No
+' or . = 'Yes
+No
+')]</value>
+      <webElementGuid>97dbd964-823b-485d-a635-bdf7cc397c6a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Position Mapping</description>
+   <name>3. Position Mapping</name>
+   <tag>EIA-391</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9b92e469-5322-479d-a8c5-c430a1aa487b</testCaseGuid>
+</TestCaseEntity>

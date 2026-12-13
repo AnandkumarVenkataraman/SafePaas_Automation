@@ -25,11 +25,10 @@ import com.kms.katalon.core.util.KeywordUtil
 //import com.kms.katalon.core.model.FailureHandling as FailureHandling
 
 //Initiate a Multi-Env UAR
-try
-{
+
 WebUI.openBrowser('')
 
-WebUI.navigateToUrl('https://us21n.safepaas.com/monitor/f?p=1000:101::::::')
+WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
 
 WebUI.maximizeWindow()
 

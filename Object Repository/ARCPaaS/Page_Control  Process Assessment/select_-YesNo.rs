@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_-YesNo</name>
+   <tag></tag>
+   <elementGuidId>e7d1b905-79c8-4e04-b6b4-cfb8ffb0f90c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P312_TESTING_REQUIRED']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P312_TESTING_REQUIRED</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Testing Required&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>19c589fd-55b3-4c92-af9a-3e4eafbe80b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P312_TESTING_REQUIRED</value>
+      <webElementGuid>51ac2d19-005d-4563-aa25-02b05f469a9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P312_TESTING_REQUIRED</value>
+      <webElementGuid>09b44f92-e73f-4c4f-8f7d-2cfd72b0174c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>241c92ce-b294-4b58-aa3e-3f2aefc39d25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>ef69a907-3318-4835-b41a-6d26b8ff06cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>d5a6671d-399d-40af-b34d-89dd881067f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>-
+Yes
+No
+</value>
+      <webElementGuid>8cad8dfe-45e7-43bf-9bde-426cf2c89742</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P312_TESTING_REQUIRED&quot;)</value>
+      <webElementGuid>cb4ea3e1-a90c-42cc-8318-25db5859aeb9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P312_TESTING_REQUIRED']</value>
+      <webElementGuid>b35e572a-8ffd-4e3e-a916-2fb840f6e7a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P312_TESTING_REQUIRED_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>3542b3b8-79ec-4a96-bc52-bef06c51514a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Testing Required'])[1]/following::select[1]</value>
+      <webElementGuid>94f5d762-6ddc-43fd-98c7-2888a83be38e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Details'])[1]/following::select[1]</value>
+      <webElementGuid>91f88858-cd0a-4319-a28d-ae8b4291ed91</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Design Effectiveness'])[2]/preceding::select[1]</value>
+      <webElementGuid>b8484a4a-7f67-461c-af7a-603653499240</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Operational Effectiveness'])[2]/preceding::select[2]</value>
+      <webElementGuid>af59e306-dfca-4a64-9e51-2e522fd6a2dc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>89d22996-439f-476c-a3d0-1f99f88a4925</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P312_TESTING_REQUIRED' and @name = 'P312_TESTING_REQUIRED' and (text() = '-
+Yes
+No
+' or . = '-
+Yes
+No
+')]</value>
+      <webElementGuid>2762af6d-3c09-4dad-9c69-d65bb7cd2e73</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

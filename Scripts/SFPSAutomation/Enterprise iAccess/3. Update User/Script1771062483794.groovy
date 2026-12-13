@@ -48,6 +48,14 @@ WebUI.selectOptionByIndex(findTestObject('Object Repository/Anand_SFPSAutomation
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage My Access/button_Request Deactivate User_B162775359869928197'))
 
+//EIA-458
+WebUI.verifyElementPresent(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage My Access/div_Department_t-Form-itemWrapper'),
+	0, FailureHandling.OPTIONAL)
+
+WebUI.verifyElementPresent(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Manage My Access/label_Department'),
+	0, FailureHandling.OPTIONAL)
+
+//ENd EIA-458
 WebUI.setText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Role Selection/input_Role Group  Role_text_field apex-item-text (2)'), 
     'assets_f')
 

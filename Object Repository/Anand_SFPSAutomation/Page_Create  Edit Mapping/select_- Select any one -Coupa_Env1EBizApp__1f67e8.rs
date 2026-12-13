@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select any one -Coupa_Env1EBizApp__1f67e8</name>
+   <tag></tag>
+   <elementGuidId>d2b64814-97d7-4405-b140-deab9b9b5d0e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#P47_PRIMARY_DS</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P47_PRIMARY_DS']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Primary Source (Value Required)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>67fa95e0-7ac2-408e-a7a3-b0e65143e994</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P47_PRIMARY_DS</value>
+      <webElementGuid>eb256417-32f0-4614-a9b1-e15ebda07d4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P47_PRIMARY_DS</value>
+      <webElementGuid>276964ee-3e4e-4948-852f-b3037271b922</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>b33095b6-a2c5-42bb-b396-467134699eab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>931e5499-707c-492a-b0da-a5ff8e9133ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>d17885b3-1363-4baf-ba2f-471016dee2b5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select any one -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z-EBS1574ENV
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+</value>
+      <webElementGuid>9e17d413-54a6-445e-bf2b-d05bd0ec3b5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P47_PRIMARY_DS&quot;)</value>
+      <webElementGuid>da1afc6a-8751-4edc-9ae6-e87f025a5841</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P47_PRIMARY_DS']</value>
+      <webElementGuid>34ba5ca8-4607-459d-85c8-683185c083f6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P47_PRIMARY_DS_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>6fea3a24-d519-4c32-9b1e-edbd7d8801c4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[1]/following::select[1]</value>
+      <webElementGuid>a0527c04-3073-416b-92b2-ff9308bddc01</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Environment Type'])[1]/preceding::select[1]</value>
+      <webElementGuid>bfa4b2b3-24b3-4c35-a09f-1ffc1d14b65d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>5196ff5c-c095-4266-b733-2b48feaa1c8b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P47_PRIMARY_DS' and @name = 'P47_PRIMARY_DS' and (text() = '- Select any one -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z-EBS1574ENV
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+' or . = '- Select any one -
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z-EBS1574ENV
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+')]</value>
+      <webElementGuid>80f603e5-4fe2-45e6-965c-d0f25e50a8c5</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

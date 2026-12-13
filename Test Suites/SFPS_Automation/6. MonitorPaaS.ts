@@ -4,7 +4,7 @@
    <name>6. MonitorPaaS</name>
    <tag></tag>
    <isRerun>false</isRerun>
-   <mailRecipient></mailRecipient>
+   <mailRecipient>anandkumar.venkataraman@safepaas.com;</mailRecipient>
    <numberOfRerun>0</numberOfRerun>
    <pageLoadTimeout>10</pageLoadTimeout>
    <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
@@ -50,14 +50,14 @@
       <guid>046c8430-5c28-4d78-93f4-736238b6a3cd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/1. Create Trackers</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/1. Create Trackers</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>377876bf-000d-4db3-b728-9d40478438a0</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/2. Edit Trackers</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/2. Edit Trackers</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -71,7 +71,7 @@
       <guid>9ba88f33-5072-476e-a572-b7af0f862080</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/3. Manage Monitors - DPS</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/3. Manage Monitors - DPS</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -85,161 +85,161 @@
       <guid>a8e965e0-c334-4cdd-9502-1d8b26bfc5ad</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/4. Manage Monitors - DTP</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/4. Manage Monitors - DTP</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>120b84f6-3b92-4ff2-8425-2836c33e0cd9</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/5. Schedule Trackers</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/5. Schedule Trackers</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>e067044e-616f-4628-b053-0ca0f0264501</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/6. ResultSets Tab - DPS</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/6. ResultSets Tab - DPS</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>3f94cbc8-4858-4b73-899f-c1bb03775c29</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/7. Snapshots Tab - DPS</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/7. Snapshots Tab - DPS</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>666eaee5-65af-451c-916c-e6e162037a1c</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/8. ResultSet Comparison</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/8. ResultSet Comparison</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>15c1baf7-7566-4b75-83b4-bd47a28988cd</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/9. Incident Status Report - Consolidated Level</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/9. Incident Status Report - Consolidated Level</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>80bfcc2e-2d06-4c87-8f62-3fdaa624f028</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/10. Incident Status Report - Change Level</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/10. Incident Status Report - Change Level</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>1d3095bc-7edb-4248-9ad4-f85ee38a9966</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/11. Open Incidents Report - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/11. Open Incidents Report - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>7f85a281-f437-4a9e-b185-be84cbd9d6ee</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/12. Open Incidents Report - DPS Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/12. Open Incidents Report - DPS Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>495dc347-bb03-4ac3-8b0c-129716fe89a1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/13. Change Tracker Report - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/13. Change Tracker Report - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>1e1fd094-d8d4-46f0-8085-1e65513788c5</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/14. Change Tracker Report - DPS Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/14. Change Tracker Report - DPS Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>726e4f9a-1836-4309-bfdf-86ce4c6e98fe</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/15. Dashboard</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/15. Dashboard</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>bf590a46-afcb-411c-ad39-dea60a6149a4</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/16. Approver - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/16. Approver - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>917e860b-fdfa-4867-84ca-070514069bd7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/17. Reviewer - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/17. Reviewer - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>f25ad070-aa4a-49d9-bb30-4790c6e95136</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/18. Approver - DPS Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/18. Approver - DPS Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>aeb31f67-1384-46cb-9f48-77750ac44881</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/19. Reviewer - DPS Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/19. Reviewer - DPS Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>edc60678-0371-40e1-882b-773f2712e731</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/20. Manage Change Tracker Roles</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/20. Manage Change Tracker Roles</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>cd572645-4b4d-41c2-be33-aab3c72778af</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/21. Assign Change Tracker Roles</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/21. Assign Change Tracker Roles</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>436ccf31-c418-416c-a449-42fd64eb33f5</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/22. Security</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/22. Security</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>73779df3-3449-4d72-855d-51cdb13da9cc</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/23. ResultSets Tab - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/23. ResultSets Tab - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>6278ad0d-60ff-4bc0-a0dc-8f8df04ddcf1</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Change Tracker/24. Snapshots Tab - DTP Monitor</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/3. Change Tracker/24. Snapshots Tab - DTP Monitor</testCaseId>
       <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>9c53992c-4399-4560-834a-dcf7defce49c</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/ConfigCompare/1. Manage Monitors</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/4. ConfigCompare/1. Manage Monitors</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>28812372-2188-4d3e-bc90-8f67c75e03c2</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/ConfigCompare/2. Manage Comparisons</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/4. ConfigCompare/2. Manage Comparisons</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -288,7 +288,7 @@
       <guid>10303de1-cdca-42dd-8aee-4e0318c6f8ee</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/Manage Monitors/1. MTP-565 Request Approve or Reject Option For Occurrence Type</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/MonitorPaaS/5. Transaction Monitor/1. MTP-565 Request Approve or Reject Option For Occurrence Type</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>

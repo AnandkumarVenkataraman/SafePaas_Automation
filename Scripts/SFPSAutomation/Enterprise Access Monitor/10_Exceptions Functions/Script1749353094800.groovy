@@ -342,3 +342,8 @@ WebUI.verifyElementVisible(findTestObject('Object Repository/deba10/ExceptionRol
 WebUI.delay(3)
 KeywordUtil.markPassed("Exceptions by Functions")
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

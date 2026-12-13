@@ -18,8 +18,6 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 
-//try
-//{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl('https://prod.safepaas.com/monitor/f?p=1000:101::::::')
@@ -131,4 +129,3 @@ WebUI.click(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_
 WebUI.click(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Files Onboarded/a_Inbox'))
 
 WebUI.closeBrowser()
-

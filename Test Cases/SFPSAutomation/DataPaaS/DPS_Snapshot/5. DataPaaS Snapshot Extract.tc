@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>5. DataPaaS Snapshot Extract</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>773e4038-eac2-4122-a39b-56e023485894</testCaseGuid>
+</TestCaseEntity>

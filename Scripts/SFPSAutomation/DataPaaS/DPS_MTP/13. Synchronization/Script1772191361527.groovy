@@ -21,8 +21,7 @@ import java.util.Date as Date
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import com.kms.katalon.core.util.KeywordUtil
-try
-{
+
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -79,8 +78,3 @@ WebUI.enhancedClick(findTestObject('Object Repository/Page_Manage Data Source/a_
 WebUI.delay(3600)
 //WebUI.callTestCase(findTestCase('SFPSAutomation/DataProbe/7. Security'), [:])
 WebUI.closeBrowser()
-}
-catch(Exception e) {
-	WebUI.comment("Exception is: " + e.getMessage())
-	KeywordUtil.markPassed("")
-}

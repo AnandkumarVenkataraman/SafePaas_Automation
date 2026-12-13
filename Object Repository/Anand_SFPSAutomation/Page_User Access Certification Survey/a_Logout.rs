@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Logout</name>
+   <tag></tag>
+   <elementGuidId>686a08dd-822b-4509-bae7-f47ad6478718</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='t_Header']/div/div[3]/ul/li[3]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Logout&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>58352a48-e1f4-4a3e-bf29-9d80a80490db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>t-Button t-Button--icon t-Button--header</value>
+      <webElementGuid>19181799-1fa6-4d8c-8fb8-23dea23b7e67</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>apex_authentication.logout?p_app_id=1500&amp;p_session_id=2641220145400</value>
+      <webElementGuid>8c13b81c-7515-4923-937a-8dfa802dd1f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+      
+      Logout
+  </value>
+      <webElementGuid>6a41ab95-6e40-4d57-b443-81539a5f4ec0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;t_Header&quot;)/div[@class=&quot;t-Header-branding&quot;]/div[@class=&quot;t-Header-navBar&quot;]/ul[@class=&quot;t-NavigationBar t-NavigationBar--classic&quot;]/li[@class=&quot;t-NavigationBar-item&quot;]/a[@class=&quot;t-Button t-Button--icon t-Button--header&quot;]</value>
+      <webElementGuid>d9cf30bd-cd10-4d08-8dc1-fbe998fbaa5a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='t_Header']/div/div[3]/ul/li[3]/a</value>
+      <webElementGuid>d5d7d928-3a73-4a25-84f2-88bb5617882d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My Certifications'])[1]/following::a[1]</value>
+      <webElementGuid>1eb51ca6-12c8-4ac4-882e-90c251cec525</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ANANDK1'])[1]/following::a[2]</value>
+      <webElementGuid>73b2ab41-da0a-4c9c-8881-5d7f1244862b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='User Access Certification: Workday_UAR_V5'])[1]/preceding::a[1]</value>
+      <webElementGuid>f2b5eb3c-c5cd-4f07-b47d-50717d62e1de</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'apex_authentication.logout?p_app_id=1500&amp;p_session_id=2641220145400')]</value>
+      <webElementGuid>f0071abc-0f94-4912-afd5-58a9220954c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[3]/a</value>
+      <webElementGuid>42a66add-b526-45e1-a4fd-e9f307f5394d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'apex_authentication.logout?p_app_id=1500&amp;p_session_id=2641220145400' and (text() = '
+      
+      Logout
+  ' or . = '
+      
+      Logout
+  ')]</value>
+      <webElementGuid>df568e86-b496-4e63-bd89-782b0cb47656</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

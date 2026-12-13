@@ -22,8 +22,7 @@ import java.util.Date as Date
 import java.time.LocalDate as LocalDate
 import java.time.format.DateTimeFormatter as DateTimeFormatter
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
-try
-{
+
 //Verify Map Roles for an EBS Env.
 WebUI.openBrowser('')
 

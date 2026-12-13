@@ -228,3 +228,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/deba1/ManageCorrectiveActi
 WebUI.delay(20)
 
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

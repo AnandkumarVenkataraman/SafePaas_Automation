@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select Plan -AP1_OCT31AP2AP3AP4AP__9f9d4a</name>
+   <tag></tag>
+   <elementGuidId>52a8558c-b79b-42eb-bd74-ad1cdc875e55</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P284_PLAN_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P284_PLAN_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Plan Name (Value Required)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>5474d073-04b6-40a9-bb30-18c5e2af6161</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P284_PLAN_ID</value>
+      <webElementGuid>e4509897-d17d-4d01-aef1-5f32d79e413e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P284_PLAN_ID</value>
+      <webElementGuid>d544dc5c-0b5c-4e73-8c2e-21a4bbb7c5ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>c5697439-bf29-4dc6-93a8-50a838dfe634</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>e398e7cc-8157-44fe-ad4c-35ebd3024528</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>77ed494f-4e68-405e-8a35-3e918b66597b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select Plan -
+AP1_OCT31
+AP2
+AP3
+AP4
+AP_OCT31_V2
+AP_OCT31_V3
+AP_OCT31_V6
+SELFASSESSMENTPLAN_V1
+TP_OCT31_V5
+</value>
+      <webElementGuid>ea58e58e-5a0c-449d-a91a-c7a999a50f9f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P284_PLAN_ID&quot;)</value>
+      <webElementGuid>bab7177c-04d7-4e0b-be2a-b80ca7140580</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P284_PLAN_ID']</value>
+      <webElementGuid>ebd1270c-c393-4474-9f5a-690f0a897f30</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P284_PLAN_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>be827d41-b210-47c9-b071-e52301d4b60e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[1]/following::select[1]</value>
+      <webElementGuid>9a20c2f3-5f7b-482e-809a-924792a9638e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Type'])[1]/preceding::select[1]</value>
+      <webElementGuid>990f929d-145f-46e8-95be-4c0118c77c37</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[1]/preceding::select[1]</value>
+      <webElementGuid>a3baa3c2-c872-4364-956c-5c91df02f42e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>0616bbd7-aa6b-4d6b-81ca-f3a7dfa70cfa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P284_PLAN_ID' and @name = 'P284_PLAN_ID' and (text() = '- Select Plan -
+AP1_OCT31
+AP2
+AP3
+AP4
+AP_OCT31_V2
+AP_OCT31_V3
+AP_OCT31_V6
+SELFASSESSMENTPLAN_V1
+TP_OCT31_V5
+' or . = '- Select Plan -
+AP1_OCT31
+AP2
+AP3
+AP4
+AP_OCT31_V2
+AP_OCT31_V3
+AP_OCT31_V6
+SELFASSESSMENTPLAN_V1
+TP_OCT31_V5
+')]</value>
+      <webElementGuid>c89ce52a-6155-4552-8397-c93aafc2a658</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

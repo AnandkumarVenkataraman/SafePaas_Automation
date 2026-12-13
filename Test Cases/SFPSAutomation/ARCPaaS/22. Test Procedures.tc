@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Test Procedures</description>
+   <name>22. Test Procedures</name>
+   <tag>ARCPaaS</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>de99c99f-f8cb-4c98-8b12-5c49cf35d931</testCaseGuid>
+</TestCaseEntity>

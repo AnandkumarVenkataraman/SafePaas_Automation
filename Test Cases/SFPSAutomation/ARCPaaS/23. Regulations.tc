@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Regulations</description>
+   <name>23. Regulations</name>
+   <tag>ARCPaaS</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9500fb2f-9ddb-41db-b862-87c01e1b5711</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Event Monitor</description>
+   <name>5. Event Monitor</name>
+   <tag>EIA-391</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1742e0e1-d5af-46cf-8ce6-fe3d66775871</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Bulk Upload</description>
+   <name>24. Bulk Upload</name>
+   <tag>ARCPaaS</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e2a2f7f2-25ae-458f-b885-d746f4ea2d58</testCaseGuid>
+</TestCaseEntity>

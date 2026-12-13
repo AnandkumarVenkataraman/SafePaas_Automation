@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Role Mapping</description>
+   <name>4. Role Mapping</name>
+   <tag>EIA-391</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>df24ca30-8885-4c93-8fd1-e0e778960a30</testCaseGuid>
+</TestCaseEntity>

@@ -350,4 +350,11 @@
          <variableId>5b4317b3-4e97-41c2-90d9-d65cb5d794b1</variableId>
       </variableLink>
    </testCaseLink>
+   <testCaseLink>
+      <guid>78b2415f-5c81-47b8-94f6-1f9d79badefa</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/SFPSAutomation/Enterprise Access Monitor/46. ERM-77 - People Roles</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
 </TestSuiteEntity>

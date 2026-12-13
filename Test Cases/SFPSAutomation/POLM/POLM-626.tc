@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>POLM-626</description>
+   <name>POLM-626</name>
+   <tag>POLM</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>57e031e0-bef1-4e81-824d-d38722f89805</testCaseGuid>
+</TestCaseEntity>

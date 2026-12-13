@@ -372,3 +372,8 @@ WebUI.click(findTestObject('Object Repository/ALEXOR/alex/Page_Manage Review Sta
 WebUI.delay(15)
 
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

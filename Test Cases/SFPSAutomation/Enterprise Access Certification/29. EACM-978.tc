@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Messaging (via &quot;i&quot; bubble icon ) and Logout Options on Survey Page</description>
+   <name>29. EACM-978</name>
+   <tag>EACM</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>57ce1dcc-c325-44b3-be6d-8506e6ca89bc</testCaseGuid>
+</TestCaseEntity>

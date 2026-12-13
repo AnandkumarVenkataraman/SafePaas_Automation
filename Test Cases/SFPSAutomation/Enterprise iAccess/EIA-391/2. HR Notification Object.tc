@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>HR Notification Object</description>
+   <name>2. HR Notification Object</name>
+   <tag>EIA-391</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>40fdf79c-a2af-4575-a256-371defd00727</testCaseGuid>
+</TestCaseEntity>

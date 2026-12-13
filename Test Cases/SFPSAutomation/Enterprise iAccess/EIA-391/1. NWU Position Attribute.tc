@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>NWU Attribute Position</description>
+   <name>1. NWU Position Attribute</name>
+   <tag>EIA-391</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7404c737-d98a-4ab8-a6cb-2dc8f8487872</testCaseGuid>
+</TestCaseEntity>

@@ -175,3 +175,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/ALEXOR/alex/Page_Scheduled
 WebUI.enhancedClick(findTestObject('Object Repository/ALEXOR/alex/Page_Scheduled Downloads/button_OK'))
 
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

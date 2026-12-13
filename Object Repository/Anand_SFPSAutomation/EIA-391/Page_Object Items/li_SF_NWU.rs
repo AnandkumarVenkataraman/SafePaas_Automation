@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_SF_NWU</name>
+   <tag></tag>
+   <elementGuidId>1395e662-5394-4ed3-9b83-b1eaafa25336</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ul[@id='P9_TRF_OBJECTS_DISPLAY']/li</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P9_TRF_OBJECTS_DISPLAY > li</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#P9_TRF_OBJECTS_DISPLAY >> internal:text=&quot;SF_NWU&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>d7165989-3439-40e9-9ddc-da68cb6db25e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SF_NWU</value>
+      <webElementGuid>51b52c1e-4785-4803-bde7-41ea5216c485</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P9_TRF_OBJECTS_DISPLAY&quot;)/li[1]</value>
+      <webElementGuid>b7b4ca06-8504-45ba-ac8a-e1e9b1ac1baa</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='P9_TRF_OBJECTS_DISPLAY']/li</value>
+      <webElementGuid>57475017-e76a-4b7c-a6b5-97bf485782a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Transformation Objects'])[1]/following::li[1]</value>
+      <webElementGuid>bc29b6ac-c0eb-4b08-9a95-177d42262cfd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cloud'])[1]/following::li[1]</value>
+      <webElementGuid>09904c87-e222-46d7-a265-36259c2d5072</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Links'])[1]/preceding::li[1]</value>
+      <webElementGuid>3dd80955-cfe0-449c-a39f-faded9f29193</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Links'])[2]/preceding::li[1]</value>
+      <webElementGuid>97bdb724-12fa-4701-ac8d-4ac085c6a822</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='SF_NWU']/parent::*</value>
+      <webElementGuid>b95c341c-d95c-41c6-a59d-50398fa051d1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div[2]/div/ul/li</value>
+      <webElementGuid>267c6918-94c2-42e9-81e4-048f9eacb408</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'SF_NWU' or . = 'SF_NWU')]</value>
+      <webElementGuid>a3cf6e41-a540-4d01-8358-546745f9d2cf</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

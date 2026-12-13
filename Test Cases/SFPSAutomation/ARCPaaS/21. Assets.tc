@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Assets</description>
+   <name>21. Assets</name>
+   <tag>ARCPaaS</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b6274129-f050-4798-b812-32ea64c4de6f</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_ATTRIBUTE1ATTRIBUTE10ATTRIBUTE2ATTRI_cc2997</name>
+   <tag></tag>
+   <elementGuidId>e10e4b82-8ea9-4b7e-9f93-21c321a55b9a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P15_NWU_POSITION_ATTR']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P15_NWU_POSITION_ATTR</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;NWU Position Attribute&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>82106232-d370-45cd-abc1-60dc98f55ca0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P15_NWU_POSITION_ATTR</value>
+      <webElementGuid>59325788-fa8e-4ab2-a885-a18706a12bb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P15_NWU_POSITION_ATTR</value>
+      <webElementGuid>1a230fc1-b422-4a36-a032-35807aedaedb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>0aff4ad0-7517-40f7-b009-0e2c1c6514ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>3e00d0df-ce15-481e-80ca-f52aa90d0c85</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>5e53a55b-3cd6-4b59-8fee-034e93b0b679</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+ATTRIBUTE1
+ATTRIBUTE10
+ATTRIBUTE2
+ATTRIBUTE3
+ATTRIBUTE4
+ATTRIBUTE5
+ATTRIBUTE6
+ATTRIBUTE7
+ATTRIBUTE8
+ATTRIBUTE9
+</value>
+      <webElementGuid>37014a49-339e-4793-972b-ac6054c2ce0f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P15_NWU_POSITION_ATTR&quot;)</value>
+      <webElementGuid>f49e680d-7546-4724-bcf3-ffc92449ffce</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P15_NWU_POSITION_ATTR']</value>
+      <webElementGuid>16a637f3-373e-4fdc-816b-6b98d68788dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P15_NWU_POSITION_ATTR_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>2d277969-efce-4875-8566-223093236307</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='NWU Position Attribute'])[1]/following::select[1]</value>
+      <webElementGuid>b66e3fdb-9621-4c38-a4d4-c10dea8ae0ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[8]/following::select[1]</value>
+      <webElementGuid>396f46ca-419c-4bc3-94fa-a44dd22051bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EIA Auto Provisioning'])[1]/preceding::select[1]</value>
+      <webElementGuid>52078264-fa70-459a-a08f-a31b599368c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[9]/preceding::select[1]</value>
+      <webElementGuid>6d9ddcee-3526-41cf-81ad-9c37c244a693</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[15]/div/div/div[2]/div/select</value>
+      <webElementGuid>38ccfa03-aff6-4cef-8975-54357cfacd94</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P15_NWU_POSITION_ATTR' and @name = 'P15_NWU_POSITION_ATTR' and (text() = '
+ATTRIBUTE1
+ATTRIBUTE10
+ATTRIBUTE2
+ATTRIBUTE3
+ATTRIBUTE4
+ATTRIBUTE5
+ATTRIBUTE6
+ATTRIBUTE7
+ATTRIBUTE8
+ATTRIBUTE9
+' or . = '
+ATTRIBUTE1
+ATTRIBUTE10
+ATTRIBUTE2
+ATTRIBUTE3
+ATTRIBUTE4
+ATTRIBUTE5
+ATTRIBUTE6
+ATTRIBUTE7
+ATTRIBUTE8
+ATTRIBUTE9
+')]</value>
+      <webElementGuid>fa45d037-3026-4bbb-a8d6-46657e08689d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

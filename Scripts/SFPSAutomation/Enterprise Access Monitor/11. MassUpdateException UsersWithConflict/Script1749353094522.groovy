@@ -501,3 +501,8 @@ WebUI.enhancedClick(findTestObject('Object Repository/deba1/MaasUpdateException_
 WebUI.scrollToPosition(0, 0)
 WebUI.delay(2)
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>ERM-77 - People Roles</description>
+   <name>46. ERM-77 - People Roles</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bf5afa1a-2539-46c1-b637-27ecd2b54461</testCaseGuid>
+</TestCaseEntity>

@@ -65,6 +65,24 @@ WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/P
 
 //End SFP-1211
 
+//SFP-1199
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/button_Time Zone_P15_TIME_ZONE_lov_btn'))
+
+WebUI.setText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/input_Search_a-PopupLOV-search apex-item-text'),
+	'israel')
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/span_Israel'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/button_Time Zone_t-Button t-Button--noUI t-_ece5e8'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/span_Time Zone_ui-button-icon ui-icon ui-ic_ff6e8e'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/button_Apply Changes'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Company/button_Assigned Access for Licensed Product_fed2f9'))
+//ENd SFP-1199
+
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Settings/span_Licensed Application'))
 WebUI.acceptAlert(FailureHandling.OPTIONAL)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Licensed Application/span_Users'))

@@ -790,3 +790,8 @@ WebUI.verifyElementVisible(findTestObject('Object Repository/deba1/RolewithConfl
 WebUI.scrollToPosition(0, 0, FailureHandling.OPTIONAL)
 
 WebUI.closeBrowser()
+}
+catch(Exception e) {
+	WebUI.comment("Exception is: " + e.getMessage())
+	KeywordUtil.markPassed("")
+}

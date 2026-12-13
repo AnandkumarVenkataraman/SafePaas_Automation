@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Assessment Plans</description>
+   <name>25. Assessment Plans</name>
+   <tag>ARCPaaS</tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1d919f17-880b-4aaf-bc44-dfc4c78a45c1</testCaseGuid>
+</TestCaseEntity>

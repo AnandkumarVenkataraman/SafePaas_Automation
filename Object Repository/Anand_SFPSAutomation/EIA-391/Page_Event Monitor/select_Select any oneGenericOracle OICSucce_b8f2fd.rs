@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Select any oneGenericOracle OICSucce_b8f2fd</name>
+   <tag></tag>
+   <elementGuidId>a7e022e9-065d-4bd3-9c69-bb7ea4f5b187</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P49_VENDOR_TYPE']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P49_VENDOR_TYPE</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Vendor Type&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>1928c53b-93b3-401d-9acc-d734a2e942a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P49_VENDOR_TYPE</value>
+      <webElementGuid>dc4015e9-ec46-41c5-9bdc-f6c1fbf8ec82</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P49_VENDOR_TYPE</value>
+      <webElementGuid>ec7a03d9-ca3a-4b9a-a0ef-f4433dadcb11</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>49cd4cac-9875-4011-914b-1309fc534edb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>7dc403bd-ca84-48e0-bf3b-7925a84cfe8f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>d179707e-6f13-42e5-9711-b3779fd27647</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Select any one
+Generic
+Oracle OIC
+SuccessFactors
+Workday
+</value>
+      <webElementGuid>7fa25b24-70ef-4005-9ef4-1e2515b09d35</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P49_VENDOR_TYPE&quot;)</value>
+      <webElementGuid>7a615ee0-6618-4583-adbc-e22afe9df113</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P49_VENDOR_TYPE']</value>
+      <webElementGuid>4295c39b-c42f-458a-9f2e-0892a0641c5f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P49_VENDOR_TYPE_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>6e6f0dbf-2a81-4e9b-bef6-46069ee78895</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Vendor Type'])[1]/following::select[1]</value>
+      <webElementGuid>b39d47fc-930a-40e1-9f92-3b16c4c760f8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Processing Status'])[1]/following::select[2]</value>
+      <webElementGuid>09327fd5-eef8-48b7-b057-79dcfcb4161c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Event Type'])[1]/preceding::select[1]</value>
+      <webElementGuid>81e86b4b-4c11-4f1b-b278-0c4606f9204e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Date Range'])[1]/preceding::select[2]</value>
+      <webElementGuid>72cb4a05-f72f-437f-98a2-b2626a47f4e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]/div/select</value>
+      <webElementGuid>2bcf7781-da2c-4eb9-ad3e-12f4a307db3c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P49_VENDOR_TYPE' and @name = 'P49_VENDOR_TYPE' and (text() = 'Select any one
+Generic
+Oracle OIC
+SuccessFactors
+Workday
+' or . = 'Select any one
+Generic
+Oracle OIC
+SuccessFactors
+Workday
+')]</value>
+      <webElementGuid>4c1a51d4-c631-4a62-8847-c8c27219169e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

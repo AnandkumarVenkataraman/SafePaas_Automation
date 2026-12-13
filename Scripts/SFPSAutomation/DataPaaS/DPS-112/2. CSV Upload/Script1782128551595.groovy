@@ -18,8 +18,6 @@ import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil as KeywordUtil
 
-//try
-//{
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL //IQA or Prod. Profile should be selected during execution
@@ -205,4 +203,30 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Files Onboarded/span_Search_ui-button-icon ui-icon ui-icon-_f5db52'))
 
+//DPS-194
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Home/span_DataProbe_a-TreeView-toggle'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Home/span_Manage Snapshot_a-TreeView-toggle'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Home/a_Guided Onboarding'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Files Onboarded/button_(Value Required)_P29_ENVIRONMENT_lov_btn (1)'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Files Onboarded/li_Z_DPS112_IDS'))
+
+WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Files Onboarded/span_Actions_fa fa-eye (1)'))
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Summary  History/td_WIZ_NETWORKUSERS_BOOK1_461707_381791_202_078418'),
+	'WIZ_NETWORKUSERS_BOOK1_461707_381791_202610120009_279', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Summary  History/td_(DTP)WIZ_NETWORKUSERS_BOOK1_461707_381791'),
+	'(DTP)WIZ_NETWORKUSERS_BOOK1_461707_381791', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Summary  History/td_Z_DPS112_IDS_LF'),
+	'Z_DPS112_IDS_LF', FailureHandling.OPTIONAL)
+
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Summary  History/h2_Step 6 - Summary  History'),
+	'Step 6 - Summary & History', FailureHandling.OPTIONAL)
+
+//ENd DPS-194
 WebUI.closeBrowser()

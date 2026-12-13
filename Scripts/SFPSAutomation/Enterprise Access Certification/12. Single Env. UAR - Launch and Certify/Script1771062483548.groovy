@@ -17,8 +17,7 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil
-try
-{
+
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -46,7 +45,11 @@ WebUI.delay(10)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Access Certification Survey/button_OK (2)'))
 WebUI.delay(75)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Access Certification Survey/button_All records verified_t-Button t-Butt_37ec13 (3)'))
-
+WebUI.delay(30)
+//EACM-974
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Scope Roles/td_Responsibility'), 'Responsibility', FailureHandling.OPTIONAL)
+//End EACM-974
+WebUI.delay(30)
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Access Certification Survey/button_Confirm Changes (1)'))
 WebUI.delay(30)
 WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_User Access Certification has been closed/h2_User Access Certification has been Completed (1)'),

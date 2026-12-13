@@ -16,8 +16,7 @@ import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil
-try
-{
+
 WebUI.openBrowser('')
 
 WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
@@ -52,6 +51,9 @@ WebUI.enhancedClick(findTestObject('Object Repository/Page_Scope Access/a (1)'))
 
 WebUI.enhancedClick(findTestObject('Object Repository/Page_Scope Roles/span_Application Object Library_t-Tabs-label'))
 
+//EACM-973
+WebUI.verifyElementText(findTestObject('Object Repository/Anand_SFPSAutomation/Page_Scope Roles/td_Responsibility'), 'Responsibility', FailureHandling.OPTIONAL)
+//End EACM-973
 WebUI.enhancedClick(findTestObject('Object Repository/Page_Scope Access/button_concat(Row text contains , , Applica_3bf12f'))
 
 WebUI.selectOptionByIndex(findTestObject('Object Repository/Page_Scope Access/select_Environment_P0_ENVIRONMENT (1)'), 0)

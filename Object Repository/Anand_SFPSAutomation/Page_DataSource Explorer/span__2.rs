@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span__2</name>
+   <tag></tag>
+   <elementGuidId>a0b96843-8001-42f1-9350-457fd2cd1273</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='R999074100000000001']/div[2]/div[2]/div/div[3]/div[2]/div[2]/div/span[4]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div:nth-child(2) > .dse-module-hdr > .dse-arrow</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>8a105e66-d7c0-4fa8-8463-7d51cef79bdf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dse-arrow</value>
+      <webElementGuid>7ad6f78a-d9f5-4ccf-a0d8-5d0ddec41860</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>▼</value>
+      <webElementGuid>681ffdd1-fd90-4c79-9091-afffae834f2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;R999074100000000001&quot;)/div[@class=&quot;t-Region-bodyWrap&quot;]/div[@class=&quot;t-Region-body&quot;]/div[@class=&quot;dse-wrap&quot;]/div[@class=&quot;dse-env&quot;]/div[@class=&quot;dse-env-body open&quot;]/div[@class=&quot;dse-module&quot;]/div[@class=&quot;dse-module-hdr&quot;]/span[@class=&quot;dse-arrow&quot;]</value>
+      <webElementGuid>27018ab5-0fe8-43b6-b39a-996e05130fdf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='R999074100000000001']/div[2]/div[2]/div/div[3]/div[2]/div[2]/div/span[4]</value>
+      <webElementGuid>995afc53-75d5-4d4b-ba53-d3d11ba85b05</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='CFGM – MonitorPaaS'])[1]/following::span[2]</value>
+      <webElementGuid>5110995e-f6f8-4938-a617-b9c982cefc97</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='M'])[2]/following::span[3]</value>
+      <webElementGuid>9a0b5d35-c4db-4126-9c49-d54f56845cfd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='DS'])[2]/preceding::span[1]</value>
+      <webElementGuid>2ae8e5e0-462b-4a74-b1a0-55a6af75a7f4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBiz_JDBC_DS'])[1]/preceding::span[2]</value>
+      <webElementGuid>cf48e996-943c-4c87-a606-cfb6e7871a5b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/span[4]</value>
+      <webElementGuid>f83f6969-e986-4e90-a3f3-823fcd0a5a88</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '▼' or . = '▼')]</value>
+      <webElementGuid>d5976218-5e49-43c9-a604-99a3cd149fc9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

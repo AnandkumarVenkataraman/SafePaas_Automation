@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select -AssetControlProcessRegulation</name>
+   <tag></tag>
+   <elementGuidId>e4af9969-d508-45ed-ab67-4ce7a0e1dd99</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P284_TEST_ITEM']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P284_TEST_ITEM</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Scope Item (Value Required)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>9b7ed5b6-bde0-4d22-b207-cc0cec5b694b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P284_TEST_ITEM</value>
+      <webElementGuid>8b2ece60-f42a-457d-874b-5473c303de8e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P284_TEST_ITEM</value>
+      <webElementGuid>6b46b1e1-1d6c-4225-af85-cc70d1cf6671</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>dd38c65d-7ade-4531-8591-c10b28409c5f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>a7b85cae-5d55-4d12-80a8-30e28cf777ca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>e59a2cf8-fa2e-44fe-afde-507b1eed6593</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select -
+Asset
+Control
+Process
+Regulation
+</value>
+      <webElementGuid>da721db3-c8ae-4691-b96a-d0dacfc972ab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P284_TEST_ITEM&quot;)</value>
+      <webElementGuid>3e0d7c6c-2bbd-4c22-8925-c762a37ab6d2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P284_TEST_ITEM']</value>
+      <webElementGuid>869239f1-7c01-40e8-8f8d-7439e210f4d1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P284_TEST_ITEM_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>ddf82227-db1a-400a-a37d-14aec9db7359</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[2]/following::select[1]</value>
+      <webElementGuid>552592cf-c08a-4495-8c72-517d863096d7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='By Testing'])[1]/preceding::select[1]</value>
+      <webElementGuid>6ef9c80f-f01f-4255-a55e-225a9af4e347</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Test Procedures'])[1]/preceding::select[2]</value>
+      <webElementGuid>01266a6e-18b3-4f3b-961e-623af171eb23</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div[2]/div[2]/div/div/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>b4251f02-7faa-4b7c-931a-0398c67a7a2d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P284_TEST_ITEM' and @name = 'P284_TEST_ITEM' and (text() = '- Select -
+Asset
+Control
+Process
+Regulation
+' or . = '- Select -
+Asset
+Control
+Process
+Regulation
+')]</value>
+      <webElementGuid>4e02b223-db03-4d16-9b70-72dbc709af27</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

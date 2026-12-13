@@ -17,13 +17,12 @@ import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
 import internal.GlobalVariable as GlobalVariable
 import org.openqa.selenium.Keys as Keys
 import com.kms.katalon.core.util.KeywordUtil
-//import static com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
-//import com.kms.katalon.core.model.FailureHandling as FailureHandling
-try
-{
+import static com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+
 WebUI.openBrowser('')
 
-WebUI.navigateToUrl('https://us21n.safepaas.com/monitor/f?p=1000:101::::::')
+WebUI.navigateToUrl(GlobalVariable.URL) //IQA or Prod. Profile should be selected during execution
 WebUI.maximizeWindow()
 
 WebUI.setText(findTestObject('Page_Login/input_Summer 2025_P101_COMPANY (1)'), 'KAT')
