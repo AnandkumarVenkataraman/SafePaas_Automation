@@ -3,7 +3,7 @@
    <description></description>
    <name>SafePaas_AutomationMar2026v2</name>
    <tag></tag>
-   <UUID>3bb5bde7-50df-44c2-8a8e-6620516b4ee2</UUID>
+   <UUID>f1ffe52b-1ea2-48cd-a5ba-202194dd746f</UUID>
    <createdEdition>ENTERPRISE</createdEdition>
    <createdVersion>10.4.3</createdVersion>
    <freeLicense>false</freeLicense>
@@ -31,5 +31,5 @@
       </systemFolderList>
    </sourceContent>
    <timeStampInProperties>false</timeStampInProperties>
-   <type>GENERIC</type>
+   <type>WEBUI</type>
 </Project>
