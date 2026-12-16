@@ -43,4 +43,3 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-1
 WebUI.takeScreenshot()
 
 WebUI.closeBrowser()
-

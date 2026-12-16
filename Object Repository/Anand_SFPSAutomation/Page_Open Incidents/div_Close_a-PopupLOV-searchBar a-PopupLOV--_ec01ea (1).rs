@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Close_a-PopupLOV-searchBar a-PopupLOV--_ec01ea (1)</name>
+   <tag></tag>
+   <elementGuidId>86c22f4f-f3f3-404f-b5ac-33c61b26505e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.a-PopupLOV-searchBar.a-PopupLOV--incremental</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_1_P1_DPS_OBJECT_SET_dlg']/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.a-PopupLOV-searchBar</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>aaf785da-01b5-4bb0-b97f-9ab66a4e8357</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-PopupLOV-searchBar a-PopupLOV--incremental</value>
+      <webElementGuid>2ce5abd5-4c8e-4272-83ca-2086e8f836d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_1_P1_DPS_OBJECT_SET_dlg&quot;)/div[@class=&quot;a-PopupLOV-searchBar a-PopupLOV--incremental&quot;]</value>
+      <webElementGuid>3896f16e-b522-420d-9f03-002a16753cb2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_1_P1_DPS_OBJECT_SET_dlg']/div</value>
+      <webElementGuid>27dc135b-4485-4df0-8292-2f416e6167a3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Close'])[1]/following::div[2]</value>
+      <webElementGuid>057e08fd-c84b-4521-a6fe-eb48851c738b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search'])[2]/following::div[2]</value>
+      <webElementGuid>9efc0be4-505b-4173-8a96-aa7f623fad34</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-All Data-'])[1]/preceding::div[1]</value>
+      <webElementGuid>2fe1f932-fa74-48a9-afb0-4461d6899851</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[1]/preceding::div[3]</value>
+      <webElementGuid>e283351e-2589-4132-b786-84a45856071f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[9]/div[2]/div</value>
+      <webElementGuid>05ef2455-d6e9-4614-ab27-3984bcc59594</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

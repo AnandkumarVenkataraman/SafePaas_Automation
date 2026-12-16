@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Close_a-PopupLOV-searchBar a-PopupLOV--_ec01ea</name>
+   <tag></tag>
+   <elementGuidId>8e1f6f92-52f5-4bb5-be79-2d4c36bb020d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.a-PopupLOV-searchBar.a-PopupLOV--incremental</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_75_P75_OBJECT_dlg']/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.a-PopupLOV-searchBar</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1a7fcab6-670f-45a0-a0aa-8d06b23690d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-PopupLOV-searchBar a-PopupLOV--incremental</value>
+      <webElementGuid>3f77d0d9-d133-4ea6-adb8-eb6c0c5ecd72</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_75_P75_OBJECT_dlg&quot;)/div[@class=&quot;a-PopupLOV-searchBar a-PopupLOV--incremental&quot;]</value>
+      <webElementGuid>7f68f17e-7b24-444c-9795-678696aa3559</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_75_P75_OBJECT_dlg']/div</value>
+      <webElementGuid>e81a9013-f2bd-4755-a977-4c06d91cfbfa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Close'])[1]/following::div[2]</value>
+      <webElementGuid>cf263b91-166b-4948-940c-a9dd27e6e088</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Search'])[3]/following::div[2]</value>
+      <webElementGuid>49f83020-54ed-41bf-bf0f-d0a16547e015</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='- Select any one -'])[3]/preceding::div[1]</value>
+      <webElementGuid>5ff6c49e-fada-4a10-9ab1-df2849606e16</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[1]/preceding::div[3]</value>
+      <webElementGuid>9a1f62f5-9607-498e-be9a-34e6a77d8a63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[10]/div[2]/div</value>
+      <webElementGuid>b97628c9-a7f7-440d-ab1c-949b3c11c48d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

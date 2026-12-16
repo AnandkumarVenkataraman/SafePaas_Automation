@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select any one -AccountsPayable - _aaec9c (1)</name>
+   <tag></tag>
+   <elementGuidId>f3da9e99-5ad9-4633-aa09-33fe3c071b7a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#P84_DTP_OBJECT</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P84_DTP_OBJECT']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Filters DTP&quot;i >> internal:label=&quot;Object&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d3f2f8a0-0196-4706-b7d0-3868d75c3525</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P84_DTP_OBJECT</value>
+      <webElementGuid>374f058b-9279-4a86-b40e-00211383f051</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P84_DTP_OBJECT</value>
+      <webElementGuid>8f42b84b-d784-4aae-9ace-3ee68963410e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>e56877d8-9dd4-4ca1-9a25-07089dc72234</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>b67fb337-7c03-4a10-8853-7194a1299fa6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>8b85bc1b-ff59-499c-aca5-5b8a7f537705</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select any one -
+AccountsPayable - AP Employee Signing LimitsAccountsPayable - AP Employee Signing Limits V2AccountsPayable - PR &amp; PO Created By Same UserEBizApp_JDBC_MTP_ObjSet - DBA_USERS_V</value>
+      <webElementGuid>96b1a9af-c01b-4043-8967-3b71a1852e02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P84_DTP_OBJECT&quot;)</value>
+      <webElementGuid>087cf0e8-9912-42da-8e78-c7e15fa5a343</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P84_DTP_OBJECT']</value>
+      <webElementGuid>cac57edc-2aae-4c4e-8b6d-8d4bcf50d324</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P84_DTP_OBJECT_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>e634a454-7d47-4762-8baf-02fbdfcde3ec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object'])[1]/following::select[1]</value>
+      <webElementGuid>9ce7dbb8-3ec7-49a6-82c9-bcf28e8e1ce1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Environment'])[1]/following::select[2]</value>
+      <webElementGuid>26b8d31d-373c-4b92-8dc2-97684cc8786c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Result Set'])[1]/preceding::select[1]</value>
+      <webElementGuid>156b17ba-b2d9-446f-bf9d-541edd87c2b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Start Date'])[1]/preceding::select[2]</value>
+      <webElementGuid>755da9fd-50f2-4788-8f7b-e19efb97abfa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]/div/select</value>
+      <webElementGuid>7659876e-5350-43e2-a1cf-76844851cb94</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P84_DTP_OBJECT' and @name = 'P84_DTP_OBJECT' and (text() = '- Select any one -
+AccountsPayable - AP Employee Signing LimitsAccountsPayable - AP Employee Signing Limits V2AccountsPayable - PR &amp; PO Created By Same UserEBizApp_JDBC_MTP_ObjSet - DBA_USERS_V' or . = '- Select any one -
+AccountsPayable - AP Employee Signing LimitsAccountsPayable - AP Employee Signing Limits V2AccountsPayable - PR &amp; PO Created By Same UserEBizApp_JDBC_MTP_ObjSet - DBA_USERS_V')]</value>
+      <webElementGuid>9dc8de01-743b-4aee-a20a-99dfa2955c05</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

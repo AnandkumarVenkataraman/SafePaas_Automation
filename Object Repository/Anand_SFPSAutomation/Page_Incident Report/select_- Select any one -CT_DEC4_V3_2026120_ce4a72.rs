@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select any one -CT_DEC4_V3_2026120_ce4a72</name>
+   <tag></tag>
+   <elementGuidId>d6ab2e61-36e6-40c6-a0f0-5db5c2f6ba8d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#P75_RESULT_SET</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P75_RESULT_SET']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Result Set&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>76f592f4-0ed3-40a2-bc1b-087aa5ee53d6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P75_RESULT_SET</value>
+      <webElementGuid>065a6da5-08e5-4a56-bacb-2ca9ea1efe20</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P75_RESULT_SET</value>
+      <webElementGuid>7070e0ec-004d-4df3-afb9-89cfd3d16b20</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>7ef4e1fe-3c48-4b0d-b232-0b32f523ad15</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>83984c60-36c8-4d4b-918e-89347375c27c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>dc1b6d90-161f-49be-84be-8a6912690d81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select any one -
+CT_DEC4_V3_202612040809CT_DEC4_V1_202612040302CT_DEC1_V3_202612010617CT_NOV27_V1_202611270449MTP_CT_NOV20_V1_202611200501</value>
+      <webElementGuid>2fbfb2c7-9dcd-42e2-9ca4-0213c64d869f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P75_RESULT_SET&quot;)</value>
+      <webElementGuid>9e2f000c-d5e6-46ac-9442-e0c3fa9f9626</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P75_RESULT_SET']</value>
+      <webElementGuid>ac9f4b25-339f-4f85-9d53-63930a1245ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P75_RESULT_SET_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>2bbd06d7-535a-4e4f-a506-4b8baef9571b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Result Set'])[1]/following::select[1]</value>
+      <webElementGuid>ad28e844-7cea-48e5-bf78-dc5d72fc9166</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object'])[2]/following::select[1]</value>
+      <webElementGuid>4856b143-0aae-4f34-8e03-c2ae73678099</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Start Date'])[1]/preceding::select[1]</value>
+      <webElementGuid>0566c117-2690-4229-b4f5-0998a3ca3b0e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='End Date'])[1]/preceding::select[1]</value>
+      <webElementGuid>02cf3663-9272-4c6e-829a-6bbbb18c1ffe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/div/select</value>
+      <webElementGuid>4136d6ed-816f-42e6-bc66-b1f71861c378</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P75_RESULT_SET' and @name = 'P75_RESULT_SET' and (text() = '- Select any one -
+CT_DEC4_V3_202612040809CT_DEC4_V1_202612040302CT_DEC1_V3_202612010617CT_NOV27_V1_202611270449MTP_CT_NOV20_V1_202611200501' or . = '- Select any one -
+CT_DEC4_V3_202612040809CT_DEC4_V1_202612040302CT_DEC1_V3_202612010617CT_NOV27_V1_202611270449MTP_CT_NOV20_V1_202611200501')]</value>
+      <webElementGuid>fa2f3a1a-d013-4aa4-bd29-88c67fa7596b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

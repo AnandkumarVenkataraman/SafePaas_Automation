@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Open Incidents - Monitor DTP</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>26d68306-1f4b-45c1-9654-15492cd46d5f</testCaseGuid>
+</TestCaseEntity>

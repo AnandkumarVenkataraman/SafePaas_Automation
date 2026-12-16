@@ -94,4 +94,3 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-1
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/DPS-112/Page_Manage Environment/button_Remove Filter'), FailureHandling.OPTIONAL)
 
 WebUI.closeBrowser()
-

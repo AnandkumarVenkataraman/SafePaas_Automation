@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>2. Open Incidents - Monitor DPS</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>67ce06a0-a56f-4deb-8637-6abd7d1b8962</testCaseGuid>
+</TestCaseEntity>

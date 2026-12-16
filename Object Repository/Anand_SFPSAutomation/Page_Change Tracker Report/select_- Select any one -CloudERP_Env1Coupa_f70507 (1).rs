@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select any one -CloudERP_Env1Coupa_f70507 (1)</name>
+   <tag></tag>
+   <elementGuidId>043d931b-8092-4ef4-9825-69d42600be85</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#P84_DPS_ENVIRONMENT</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P84_DPS_ENVIRONMENT']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Filters DPS&quot;i >> internal:label=&quot;Environment&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>3370e6e3-531d-4dea-bdbf-974d24bc0d51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P84_DPS_ENVIRONMENT</value>
+      <webElementGuid>0d52986a-da9f-4161-8a8f-0c4a8397da17</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P84_DPS_ENVIRONMENT</value>
+      <webElementGuid>e32e69f5-6e58-4673-9998-f41cec8cabf9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>dee3d2bd-248d-4968-935b-96e22360047d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>ae81db2b-1635-43dc-83df-4d4594028388</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>5d2c2dd5-bba2-4db4-90fa-84d1c39d4436</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select any one -
+CloudERP_Env1
+Coupa_Env1
+EBiz_SFTP
+EBizApp_JDBC_Env
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDay_Env
+WorkDay_NewEnv
+WorkDayEnv_3
+Z-EBS1574ENV
+Z1639_NEv1
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_TEST_ENV3
+ZtestCoupa2
+</value>
+      <webElementGuid>cd3241fb-3479-400e-89e1-449b6d86fe43</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P84_DPS_ENVIRONMENT&quot;)</value>
+      <webElementGuid>1f60ccfa-c69d-4893-98a2-38baf3905e61</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P84_DPS_ENVIRONMENT']</value>
+      <webElementGuid>a793baf4-9f34-4776-b23c-d87d21e5b534</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P84_DPS_ENVIRONMENT_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>9b20c838-78b0-40a8-ba3e-38f839c8d463</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Environment'])[2]/following::select[1]</value>
+      <webElementGuid>f8dc6ea6-ba22-45d2-9aee-8e34c35646fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No data was found for the current filter set'])[1]/following::select[1]</value>
+      <webElementGuid>c9e531c3-ff66-42a2-9a81-6a681808bd2d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object'])[2]/preceding::select[1]</value>
+      <webElementGuid>ef9a0749-9e44-49b2-bfd9-9cda7895e402</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Result Set'])[2]/preceding::select[2]</value>
+      <webElementGuid>eb08bed3-e5cb-4579-8c44-cdf2984ee01a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div/div/div/div/div/div[2]/div/select</value>
+      <webElementGuid>2e651ad7-a274-4b1d-8ed6-8dbbc9fd98a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P84_DPS_ENVIRONMENT' and @name = 'P84_DPS_ENVIRONMENT' and (text() = '- Select any one -
+CloudERP_Env1
+Coupa_Env1
+EBiz_SFTP
+EBizApp_JDBC_Env
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDay_Env
+WorkDay_NewEnv
+WorkDayEnv_3
+Z-EBS1574ENV
+Z1639_NEv1
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_TEST_ENV3
+ZtestCoupa2
+' or . = '- Select any one -
+CloudERP_Env1
+Coupa_Env1
+EBiz_SFTP
+EBizApp_JDBC_Env
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDay_Env
+WorkDay_NewEnv
+WorkDayEnv_3
+Z-EBS1574ENV
+Z1639_NEv1
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_TEST_ENV3
+ZtestCoupa2
+')]</value>
+      <webElementGuid>9c66a628-0cd9-40b3-8083-f3d8f49f35ec</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

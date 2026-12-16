@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>3. Manage MonitorPaaS Roles</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8f6a7a45-6c36-4139-84fa-7fa763447607</testCaseGuid>
+</TestCaseEntity>
