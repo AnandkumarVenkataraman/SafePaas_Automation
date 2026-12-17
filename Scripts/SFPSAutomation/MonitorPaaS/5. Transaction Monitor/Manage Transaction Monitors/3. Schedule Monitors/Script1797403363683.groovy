@@ -81,5 +81,7 @@ WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_
 
 WebUI.enhancedClick(findTestObject('Object Repository/Anand_SFPSAutomation/Page_TM Scheduler Tab/button_Job initiated TM_DEC16_V2_t-Button t_5bcaac'))
 
+WebUI.delay(3600) //giving a delay in order for the job to complete
+
 WebUI.closeBrowser()
 

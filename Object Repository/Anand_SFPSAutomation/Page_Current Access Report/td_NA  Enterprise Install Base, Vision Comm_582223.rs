@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_NA  Enterprise Install Base, Vision Comm_582223</name>
+   <tag></tag>
+   <elementGuidId>810a34b3-bc85-406a-b132-7bbefbf3e494</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='990000000000000020_orig']/tbody/tr[2]/td[3]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=cell[name=&quot;N/A | Enterprise Install Base, Vision Communications (USA), Application Object Library | OTL Self Service, Vision Health System, Application Object Library | APS Release, Application Object Library | Asset Tracking Super User, N/A | Preferences SSWA, Application Object Library | Assets Progress FR, N/A | Employee Self-Service, Vision Health System&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>c693a1b6-3328-4fac-a11c-2d5a151c295e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value> u-tL</value>
+      <webElementGuid>9697baad-8317-49b9-94bc-05ca3e3f19c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>headers</name>
+      <type>Main</type>
+      <value>C990000000000000130</value>
+      <webElementGuid>6242e584-ae5f-4b78-be41-d4f3725d9e7c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>N/A | Enterprise Install Base, Vision Communications (USA), Application Object Library | OTL Self Service, Vision Health System, Application Object Library | APS Release, Application Object Library | Asset Tracking Super User, N/A | Preferences SSWA, Application Object Library | Assets Progress FR, N/A | Employee Self-Service, Vision Health System</value>
+      <webElementGuid>0f6f3558-ed2f-4b68-b196-41af0db21d04</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;990000000000000020_orig&quot;)/tbody[1]/tr[2]/td[@class=&quot;u-tL&quot;]</value>
+      <webElementGuid>9e1cf22e-fb29-49a8-ac66-627c8d15b2dc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='990000000000000020_orig']/tbody/tr[2]/td[3]</value>
+      <webElementGuid>b323d1bb-fda5-41a5-a5be-8c0178c1cb68</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[1]/following::td[1]</value>
+      <webElementGuid>21148d3e-0b39-45d1-a109-71554f96c3d2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Alvi, Mrs. Arianna'])[1]/following::td[2]</value>
+      <webElementGuid>0cd56cc8-b66e-4b64-9775-0f6202cf30a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pending'])[1]/preceding::td[2]</value>
+      <webElementGuid>4aea2e71-2a40-463d-90d6-eee2b2bb942e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='N/A'])[1]/preceding::td[5]</value>
+      <webElementGuid>4f4e93a3-dc61-49eb-a86e-e54a85c97b76</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='N/A | Enterprise Install Base, Vision Communications (USA), Application Object Library | OTL Self Service, Vision Health System, Application Object Library | APS Release, Application Object Library | Asset Tracking Super User, N/A | Preferences SSWA, Application Object Library | Assets Progress FR, N/A | Employee Self-Service, Vision Health System']/parent::*</value>
+      <webElementGuid>41bb1d32-c2f5-4ab6-b18d-fbf501004bac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[3]</value>
+      <webElementGuid>bab3035d-0d02-4b0b-a20f-7a60cf3793f5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[(text() = 'N/A | Enterprise Install Base, Vision Communications (USA), Application Object Library | OTL Self Service, Vision Health System, Application Object Library | APS Release, Application Object Library | Asset Tracking Super User, N/A | Preferences SSWA, Application Object Library | Assets Progress FR, N/A | Employee Self-Service, Vision Health System' or . = 'N/A | Enterprise Install Base, Vision Communications (USA), Application Object Library | OTL Self Service, Vision Health System, Application Object Library | APS Release, Application Object Library | Asset Tracking Super User, N/A | Preferences SSWA, Application Object Library | Assets Progress FR, N/A | Employee Self-Service, Vision Health System')]</value>
+      <webElementGuid>8ecf8a23-5e0f-4e34-a21a-deba4657e489</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
