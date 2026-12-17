@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select -STP_ObjSetO2C_ObjSetEBizAp_87e7a8</name>
+   <tag></tag>
+   <elementGuidId>a360815f-7734-4103-bddb-c61216d3afca</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P130_DTP_OBJECT_SET']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P130_DTP_OBJECT_SET</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Edit Monitors DTP&quot;s >> internal:label=&quot;Object Set&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>10cc0c01-7364-4631-a23c-8938d7505b29</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P130_DTP_OBJECT_SET</value>
+      <webElementGuid>e03294b6-c6cb-432a-bd5d-bc72c0eb8e73</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P130_DTP_OBJECT_SET</value>
+      <webElementGuid>63ac9c15-6c71-4c0c-bfe9-b9283bfec4f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>101a041e-4dfb-448b-9d64-67bc2c0d852e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>5a2e2396-b352-403c-a201-8467231135d7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>24a48750-79a0-45aa-aaff-fd1b283fad36</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-action</name>
+      <type>Main</type>
+      <value>a-submit?request=P130_DTP_OBJECT_SET</value>
+      <webElementGuid>d3852b7d-6cb4-456c-b6b8-b0de823abd74</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select -
+STP_ObjSet
+O2C_ObjSet
+EBizApp_JDBC_MTP_ObjSet
+AccountsPayable
+</value>
+      <webElementGuid>221e6e96-353f-49c2-aae9-577f824dc847</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P130_DTP_OBJECT_SET&quot;)</value>
+      <webElementGuid>470e7469-2896-4cc8-81fe-9eb02fc6e0b7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P130_DTP_OBJECT_SET']</value>
+      <webElementGuid>5077eb60-b8d8-45a7-8e63-d6b0ee0d6a60</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P130_DTP_OBJECT_SET_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>634fcc59-6eb3-406c-bb5c-ae13479e47da</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object Set'])[2]/following::select[1]</value>
+      <webElementGuid>07619f7d-6d6d-4a81-83ae-f9d607ad36f7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edit Monitors DTP'])[2]/following::select[1]</value>
+      <webElementGuid>0cf85b19-88cf-41c3-8e4c-9507b98ebd09</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dtp App Type Version'])[1]/preceding::select[1]</value>
+      <webElementGuid>1ab9344f-58ac-4800-a9dc-853c766ac371</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBS122'])[2]/preceding::select[1]</value>
+      <webElementGuid>8d6536bb-b6de-4585-81c3-92e2f96de79b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div[2]/div[2]/div/div/div/div/div[2]/div/select</value>
+      <webElementGuid>8411e7b8-3e04-4497-ac7e-5467b6512384</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P130_DTP_OBJECT_SET' and @name = 'P130_DTP_OBJECT_SET' and (text() = '- Select -
+STP_ObjSet
+O2C_ObjSet
+EBizApp_JDBC_MTP_ObjSet
+AccountsPayable
+' or . = '- Select -
+STP_ObjSet
+O2C_ObjSet
+EBizApp_JDBC_MTP_ObjSet
+AccountsPayable
+')]</value>
+      <webElementGuid>451cb679-00fc-4497-84bf-68d65007bc25</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

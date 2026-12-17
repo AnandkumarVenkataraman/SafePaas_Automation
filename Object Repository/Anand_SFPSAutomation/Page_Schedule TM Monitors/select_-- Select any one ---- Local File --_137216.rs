@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_-- Select any one ---- Local File --_137216</name>
+   <tag></tag>
+   <elementGuidId>695b4073-6de2-474e-9ab0-f71cbabde177</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P138_DS_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P138_DS_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Datasource (Value Required)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>2eafd323-5d3e-40c7-98fd-a15d3aee1c4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P138_DS_ID</value>
+      <webElementGuid>d58bcdaf-df60-4df2-abd4-3af7d9601d90</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P138_DS_ID</value>
+      <webElementGuid>70fb31e3-ef4c-455c-864e-8b3d90fe5c71</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>a1e399e5-8238-4329-9cd2-bff0f7fcaecf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>9125e6bf-83a5-4e2b-9973-f422dc6ec174</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>dad583f9-bdc0-4d99-800f-13fa8c3d2474</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+
+-- Select any one ---- Local File --SFTP_Env2_DS_LocalSFTP_Env2_JDBC_DSZ_DPS112_4a_LFZ_DPS112_Env1_DS_LocalFilesZ_EBS_DS7Z_DPS112_Env3_DSZ_DPS112_Env3a_LFZ_EBS_DSZ_EBS_DSZ_EBS_DS3Z_EBS_DS4Z_EBS_DS5Z_EBS_DS6SFTP_DSEBiz_JDBC_DSZ_DPS112_Env2_LF</value>
+      <webElementGuid>b7a37ee6-02c9-4424-b5b9-4c4ea4226041</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P138_DS_ID&quot;)</value>
+      <webElementGuid>f021e6ce-d608-4f0b-a0f3-24a3126f01ba</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P138_DS_ID']</value>
+      <webElementGuid>2e6dc504-d4cf-493a-9e14-cc35caa3550f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P138_DS_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>c3635523-6e96-4f25-984b-cde912f30c5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[4]/following::select[1]</value>
+      <webElementGuid>0625ebfb-05cc-402e-86f3-38e5fb666f57</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[5]/preceding::select[1]</value>
+      <webElementGuid>f8b71119-141d-49fd-a100-91bb0a9a837d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div/div[2]/div/select</value>
+      <webElementGuid>36f8b268-87c1-45ed-9de7-cc73023fa630</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P138_DS_ID' and @name = 'P138_DS_ID' and (text() = '
+
+-- Select any one ---- Local File --SFTP_Env2_DS_LocalSFTP_Env2_JDBC_DSZ_DPS112_4a_LFZ_DPS112_Env1_DS_LocalFilesZ_EBS_DS7Z_DPS112_Env3_DSZ_DPS112_Env3a_LFZ_EBS_DSZ_EBS_DSZ_EBS_DS3Z_EBS_DS4Z_EBS_DS5Z_EBS_DS6SFTP_DSEBiz_JDBC_DSZ_DPS112_Env2_LF' or . = '
+
+-- Select any one ---- Local File --SFTP_Env2_DS_LocalSFTP_Env2_JDBC_DSZ_DPS112_4a_LFZ_DPS112_Env1_DS_LocalFilesZ_EBS_DS7Z_DPS112_Env3_DSZ_DPS112_Env3a_LFZ_EBS_DSZ_EBS_DSZ_EBS_DS3Z_EBS_DS4Z_EBS_DS5Z_EBS_DS6SFTP_DSEBiz_JDBC_DSZ_DPS112_Env2_LF')]</value>
+      <webElementGuid>8f082c1a-90ed-45f9-a0ee-883e2569640d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

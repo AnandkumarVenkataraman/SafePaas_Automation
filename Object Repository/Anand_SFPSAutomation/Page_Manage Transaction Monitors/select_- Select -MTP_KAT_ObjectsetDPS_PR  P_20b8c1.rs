@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select -MTP_KAT_ObjectsetDPS_PR  P_20b8c1</name>
+   <tag></tag>
+   <elementGuidId>91ca2b59-b693-4aeb-8db4-36dfac799b0c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P130_DPS_OBJECT_SET']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P130_DPS_OBJECT_SET</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Edit Monitors DPS&quot;s >> internal:label=&quot;Object Set&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d5bbb21e-d8f7-4b70-9445-31d895771f53</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P130_DPS_OBJECT_SET</value>
+      <webElementGuid>7f12b163-aa1c-4a49-ba28-f25b5f9827a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P130_DPS_OBJECT_SET</value>
+      <webElementGuid>6f1c5e15-b0a0-4faa-9cc0-ffd0fbc94253</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>1fb415d7-7896-4c73-b333-ec6298263b5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>ad14b1fa-3187-456c-889c-4dd7bd89f6fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>f7e99596-2011-4dcc-ba3e-87898692facd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-action</name>
+      <type>Main</type>
+      <value>a-submit?request=P130_DPS_OBJECT_SET</value>
+      <webElementGuid>8376e731-7a3a-40ef-afc3-7026e83ac4c0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select -
+MTP_KAT_Objectset
+DPS_PR &amp; PO Created By Same User_OS
+559_ObjectSet_V3
+559_ObjectSet_V2
+559_ObjectSet
+</value>
+      <webElementGuid>884db0f5-0144-4d8c-9ae4-6656896dc0f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P130_DPS_OBJECT_SET&quot;)</value>
+      <webElementGuid>92d8b34f-5bbb-4b7f-9582-10e07bb554a8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P130_DPS_OBJECT_SET']</value>
+      <webElementGuid>f8419c29-c236-45e4-a0fa-1a6cef9f1c22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P130_DPS_OBJECT_SET_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>750c986c-2a75-4cdf-872d-889859372c08</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object Set'])[1]/following::select[1]</value>
+      <webElementGuid>6c826b92-2b02-4519-a4c4-f50c4132a48a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Deploy'])[1]/following::select[1]</value>
+      <webElementGuid>e5c8ce7c-f5a7-4ab0-b399-7899d5a0ffef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dps App Type Version'])[1]/preceding::select[1]</value>
+      <webElementGuid>cd4d9fc8-40e9-4e82-8524-ac764bb9aa83</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBS122'])[1]/preceding::select[1]</value>
+      <webElementGuid>5817f748-6b23-42df-92f4-d72f77630e48</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>ba4fc308-7b14-41d2-bf47-5877766ac5a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P130_DPS_OBJECT_SET' and @name = 'P130_DPS_OBJECT_SET' and (text() = '- Select -
+MTP_KAT_Objectset
+DPS_PR &amp; PO Created By Same User_OS
+559_ObjectSet_V3
+559_ObjectSet_V2
+559_ObjectSet
+' or . = '- Select -
+MTP_KAT_Objectset
+DPS_PR &amp; PO Created By Same User_OS
+559_ObjectSet_V3
+559_ObjectSet_V2
+559_ObjectSet
+')]</value>
+      <webElementGuid>d2cec147-ef30-48eb-bf61-221e7893b1bb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

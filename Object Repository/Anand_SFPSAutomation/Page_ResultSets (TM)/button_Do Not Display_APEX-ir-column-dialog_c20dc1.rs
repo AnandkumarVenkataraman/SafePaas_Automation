@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Do Not Display_APEX-ir-column-dialog_c20dc1</name>
+   <tag></tag>
+   <elementGuidId>caa1c7ee-6d00-470a-a573-910e3db908ec</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='APEX-ir-column-dialog-shuttle-moveall']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#APEX-ir-column-dialog-shuttle-moveall</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Move All&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>fbcca211-fd71-4836-8bb8-ce02c80e02be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>APEX-ir-column-dialog-shuttle-moveall</value>
+      <webElementGuid>c2a22cde-c692-42e1-8dfe-0d734773981d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-Button a-Button--noLabel a-Button--withIcon a-Button--small a-Button--noUI a-Button--shuttle</value>
+      <webElementGuid>861c4516-df20-4ec2-97d7-b49a730433ee</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>74ad456e-2140-459e-b2a1-437360278b90</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>title</name>
+      <type>Main</type>
+      <value>Move All</value>
+      <webElementGuid>1f1e3216-f3b5-4d00-a92e-715a1bca5592</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-label</name>
+      <type>Main</type>
+      <value>Move All</value>
+      <webElementGuid>e21357e9-0b86-4cc2-ba3d-248fab44a41f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;APEX-ir-column-dialog-shuttle-moveall&quot;)</value>
+      <webElementGuid>a7f3f802-8e04-40d6-ace3-88cfa15bb02e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='APEX-ir-column-dialog-shuttle-moveall']</value>
+      <webElementGuid>31d51f9d-5f2a-4787-b87d-ec7006b5282d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='R46959803308295260_dialog_js']/div/div[2]/button[2]</value>
+      <webElementGuid>b4f604bd-d74c-4579-8c9c-83a8973ba841</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Do Not Display'])[1]/following::button[2]</value>
+      <webElementGuid>7bf346ee-b4ae-4fa8-887e-844e7b729b20</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Select Columns'])[2]/following::button[3]</value>
+      <webElementGuid>9ff1efec-ea6e-46c8-a1ee-c0744778800a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Display in Report'])[1]/preceding::button[4]</value>
+      <webElementGuid>dd4093c8-33b0-401c-95ec-0ec69342931e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[1]/preceding::button[8]</value>
+      <webElementGuid>5bae8635-1bb7-45d3-8984-87b52301c710</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[2]</value>
+      <webElementGuid>1d83599c-b29a-4aa3-b38e-710ba4e39441</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@id = 'APEX-ir-column-dialog-shuttle-moveall' and @type = 'button' and @title = 'Move All']</value>
+      <webElementGuid>894f3f03-604f-4419-a482-384f0b0cd2d8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
