@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Value -SCIM_PKG_Revoke_Me_33432c</name>
+   <tag></tag>
+   <elementGuidId>ca9f8460-82f8-4818-ab91-f7617d334136</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_DEACTIVATE_USER_OBJECT_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_DEACTIVATE_USER_OBJECT_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Object for User Deactivation&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>b6611a46-fdbe-4d83-aea2-ca29e71a1fc7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_DEACTIVATE_USER_OBJECT_ID</value>
+      <webElementGuid>d19e1051-1cc1-497b-8b50-29215b4b43bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_DEACTIVATE_USER_OBJECT_ID</value>
+      <webElementGuid>d6cbb2ac-d05e-4f71-bd5c-ff57c91684fa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>6a329913-bb74-43a2-8f6b-91e0f4b2892f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>91cac717-8302-471a-8fe4-274d3d372697</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>5988d856-19aa-482c-95a2-2a4e26dcb0bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Create_User
+SCIM_PKG_Assign_Members
+</value>
+      <webElementGuid>b77fd9a5-b68a-4f6c-b3ac-4c55c036f526</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_DEACTIVATE_USER_OBJECT_ID&quot;)</value>
+      <webElementGuid>70985fa2-e107-48cd-bda3-890cb013bd4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>1e643400-aa64-497f-b755-176e863621b3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_DEACTIVATE_USER_OBJECT_ID']</value>
+      <webElementGuid>29320791-36f0-4a2e-9eef-0bcca79e367c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_DEACTIVATE_USER_OBJECT_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>cf8b1c47-31c7-4b5f-b1fe-43b14c1e2614</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object for User Deactivation'])[1]/following::select[1]</value>
+      <webElementGuid>ba30bb59-1cf7-41d3-8849-52a01f937559</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[3]/following::select[1]</value>
+      <webElementGuid>aee605cc-4ab5-4e4d-b27c-8c257a498833</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Assign Role Enabled'])[1]/preceding::select[1]</value>
+      <webElementGuid>d5d66c3a-d1b4-4ca8-a3b3-b52f5a740b74</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[4]/preceding::select[1]</value>
+      <webElementGuid>cee1b0b4-e807-4230-bd85-fe3a9ab997bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>4cbbdd03-1999-4604-ad39-66e0aacf964f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_DEACTIVATE_USER_OBJECT_ID' and @name = 'P42_DEACTIVATE_USER_OBJECT_ID' and (text() = '- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Create_User
+SCIM_PKG_Assign_Members
+' or . = '- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Create_User
+SCIM_PKG_Assign_Members
+')]</value>
+      <webElementGuid>486f1e09-ec31-4d8c-a29f-413f02961d34</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

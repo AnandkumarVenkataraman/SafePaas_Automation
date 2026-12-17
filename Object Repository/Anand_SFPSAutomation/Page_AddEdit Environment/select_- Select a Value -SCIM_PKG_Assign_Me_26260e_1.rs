@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Value -SCIM_PKG_Assign_Me_26260e_1</name>
+   <tag></tag>
+   <elementGuidId>56a9baf2-9e15-4919-85ff-01fc68f8f94b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_REVOKE_ROLE_OBJECT_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_REVOKE_ROLE_OBJECT_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Object for Role Revocation&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>c9ea4912-3902-4663-b4e0-8c7efc3146f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_REVOKE_ROLE_OBJECT_ID</value>
+      <webElementGuid>fa6af10e-cc1d-4fa0-9b0b-09bca0f83448</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_REVOKE_ROLE_OBJECT_ID</value>
+      <webElementGuid>fffd56ea-de08-4dfd-9814-b011a74f959e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>24718432-9a57-47f5-a204-98b67aa20f31</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>8346a824-2be9-4b91-ad3d-b4811f0a1d6f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>7973adb0-50fc-4b4d-bf7a-749f30c6370d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+</value>
+      <webElementGuid>d4b71f7e-5496-4db8-a0f3-eb2719b1daa7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_REVOKE_ROLE_OBJECT_ID&quot;)</value>
+      <webElementGuid>ade6225c-a18a-4245-9d7c-d803a212b8d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>df22da95-7305-4b14-856d-9d5e5749e257</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_REVOKE_ROLE_OBJECT_ID']</value>
+      <webElementGuid>0c1cdd72-e9c6-4f03-b4f3-2dd4ab6c1521</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_REVOKE_ROLE_OBJECT_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>d56ffa84-8423-4f41-93ff-6a997fc1f43b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object for Role Revocation'])[1]/following::select[1]</value>
+      <webElementGuid>26c01f74-2106-47f1-b4fd-cd78a85a4a93</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[5]/following::select[1]</value>
+      <webElementGuid>b22fd628-0cda-4aca-a280-0453dae7fe32</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[2]/preceding::select[1]</value>
+      <webElementGuid>969885bf-71c0-44f9-be9f-227866c8c04e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>3a4daccb-c8f2-49ac-88dd-59d68e9e03cf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_REVOKE_ROLE_OBJECT_ID' and @name = 'P42_REVOKE_ROLE_OBJECT_ID' and (text() = '- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+' or . = '- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+')]</value>
+      <webElementGuid>63e96f1d-7c33-4216-b44a-44ab3a99601e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

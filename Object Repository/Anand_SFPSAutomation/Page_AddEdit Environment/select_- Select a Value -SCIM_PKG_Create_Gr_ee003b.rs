@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Value -SCIM_PKG_Create_Gr_ee003b</name>
+   <tag></tag>
+   <elementGuidId>bee1161f-a60f-402b-a8d0-347496059240</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_CREATE_USER_OBJECT_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_CREATE_USER_OBJECT_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Object for User Creation&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>ee6c0e11-c266-40b3-b87e-fd8d2b9464d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_CREATE_USER_OBJECT_ID</value>
+      <webElementGuid>9c14633a-1ebf-444b-82b5-632c4e5ef951</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_CREATE_USER_OBJECT_ID</value>
+      <webElementGuid>e8429617-8481-4c82-a1ca-9802e06dce05</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>cd4df0f8-998f-423e-84c2-664ab04659da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>7cd52afd-3fd7-479d-98e6-96ecb1fdcec4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>132aec12-90e4-43e8-800f-16c3af8f1447</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Value -
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+</value>
+      <webElementGuid>9b2e0050-d43c-4f13-b755-a2b0c1eb494f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_CREATE_USER_OBJECT_ID&quot;)</value>
+      <webElementGuid>51f78ef0-50de-484d-969f-657248a82695</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>346b4ff1-4a29-4c82-aca5-368fa9467149</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_CREATE_USER_OBJECT_ID']</value>
+      <webElementGuid>48887b42-3d95-44bd-9133-11d02f2b4b98</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_CREATE_USER_OBJECT_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>e5d790b2-4390-4f2a-a6df-89de265df6c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object for User Creation'])[1]/following::select[1]</value>
+      <webElementGuid>6845f1f3-cfd9-447a-bf3a-f9f58140dc28</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[1]/following::select[1]</value>
+      <webElementGuid>cf6b792d-445d-45ef-aff2-f7eeb55a467c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update User Enabled'])[1]/preceding::select[1]</value>
+      <webElementGuid>0e635b0d-b60b-413b-87bd-4942b4d029bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[2]/preceding::select[1]</value>
+      <webElementGuid>6eba48cf-e779-4034-9b80-109754ec8d9b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/select</value>
+      <webElementGuid>a0b184ee-f548-4712-b52f-eb82abe065e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_CREATE_USER_OBJECT_ID' and @name = 'P42_CREATE_USER_OBJECT_ID' and (text() = '- Select a Value -
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+' or . = '- Select a Value -
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+')]</value>
+      <webElementGuid>3cad459a-e02a-4356-84fc-b1d938a02909</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

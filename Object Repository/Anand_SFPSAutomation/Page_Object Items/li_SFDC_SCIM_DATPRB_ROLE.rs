@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_SFDC_SCIM_DATPRB_ROLE</name>
+   <tag></tag>
+   <elementGuidId>3d4e2fb2-3b54-44a7-b1a4-0ec599646584</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//ul[@id='P9_TRF_OBJECTS_DISPLAY']/li</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P9_TRF_OBJECTS_DISPLAY > li</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#P9_TRF_OBJECTS_DISPLAY >> internal:text=&quot;SFDC_SCIM_DATPRB_ROLE&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>16b4e938-f452-4927-b53e-fc24b14c8f87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SFDC_SCIM_DATPRB_ROLE</value>
+      <webElementGuid>3f546b43-c4ee-417f-aebd-a7b650cdfb84</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P9_TRF_OBJECTS_DISPLAY&quot;)/li[1]</value>
+      <webElementGuid>b5bd430f-011c-498a-aa52-eb87d29c7944</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//ul[@id='P9_TRF_OBJECTS_DISPLAY']/li</value>
+      <webElementGuid>c53e5a58-df30-4581-963f-53341397b1c4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Transformation Objects'])[1]/following::li[1]</value>
+      <webElementGuid>32bff1bc-20f7-4286-bfc7-afd7ec2d08e3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cloud'])[1]/following::li[1]</value>
+      <webElementGuid>1ab99050-19a2-4c4a-aae9-a5fe7f61b8a0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Links'])[1]/preceding::li[1]</value>
+      <webElementGuid>be950c4d-49f2-4367-a33c-d8643edd1825</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Links'])[2]/preceding::li[1]</value>
+      <webElementGuid>dbfec800-534c-4bc0-bc98-6c35118e9ab0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='SFDC_SCIM_DATPRB_ROLE']/parent::*</value>
+      <webElementGuid>a244347c-3238-4e1b-b6fb-9953b077ed57</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div[2]/div/ul/li</value>
+      <webElementGuid>c1d39401-fc7d-4f03-8783-a2c9d650842b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'SFDC_SCIM_DATPRB_ROLE' or . = 'SFDC_SCIM_DATPRB_ROLE')]</value>
+      <webElementGuid>dc104899-f99a-4edf-b9e3-bb5c3779b9a2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

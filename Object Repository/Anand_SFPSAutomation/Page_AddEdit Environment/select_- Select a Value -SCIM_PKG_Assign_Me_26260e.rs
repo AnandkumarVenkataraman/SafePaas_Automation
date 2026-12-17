@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Value -SCIM_PKG_Assign_Me_26260e</name>
+   <tag></tag>
+   <elementGuidId>1b6695c7-b704-4412-9fd3-2716941b928f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_ASSIGN_ROLE_OBJECT_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_ASSIGN_ROLE_OBJECT_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Object for Role Assignment&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>8294fdaa-644f-40d9-9571-acc99b501ec2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_ASSIGN_ROLE_OBJECT_ID</value>
+      <webElementGuid>9ffa0dc1-cdbe-4f61-9def-0c8287bfd3e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_ASSIGN_ROLE_OBJECT_ID</value>
+      <webElementGuid>5ee223f4-4e47-477b-87cc-3ad976e127a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>f0df6b1b-ece9-4293-8b12-b0a01f1ea3f1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>6c575d63-5a22-4530-8fa5-6f1d7d4f21cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>1f4fcde4-47ca-4423-90fc-06876f2b0f46</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+</value>
+      <webElementGuid>26068008-7419-42e2-a6fb-c0f5be758a21</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_ASSIGN_ROLE_OBJECT_ID&quot;)</value>
+      <webElementGuid>b383f45d-4c8e-4907-be62-e720feec0f64</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>6d664443-1e01-4fbc-8253-43b0443ea31a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_ASSIGN_ROLE_OBJECT_ID']</value>
+      <webElementGuid>bbd47496-fd22-4649-905a-06d857e81327</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_ASSIGN_ROLE_OBJECT_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>03785882-586a-48c0-a22d-5046e30e7581</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object for Role Assignment'])[1]/following::select[1]</value>
+      <webElementGuid>739a7fa1-9615-4472-a643-2e7a7a7e96e5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[4]/following::select[1]</value>
+      <webElementGuid>c6232248-e9bf-439b-88ca-ac74cd8d1b03</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Revoke Role Enabled'])[1]/preceding::select[1]</value>
+      <webElementGuid>debb950c-f6b2-4ede-8916-80229cdf6270</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[5]/preceding::select[1]</value>
+      <webElementGuid>c6decf34-fa70-4e31-829f-59a073e4a5db</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>1d5d63e8-6554-4a6d-ba94-972e3d1e2e38</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_ASSIGN_ROLE_OBJECT_ID' and @name = 'P42_ASSIGN_ROLE_OBJECT_ID' and (text() = '- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+' or . = '- Select a Value -
+SCIM_PKG_Assign_Members
+SCIM_PKG_Create_Group
+SCIM_PKG_Create_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Get_User
+SCIM_PKG_List_Groups
+SCIM_PKG_List_Users
+SCIM_PKG_Probe
+SCIM_PKG_Proxy_Groups
+SCIM_PKG_Proxy_Users
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Search_Group
+SCIM_PKG_Search_User
+SCIM_PKG_Update_User
+')]</value>
+      <webElementGuid>5f890a27-2f70-41e2-a065-84396273851c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

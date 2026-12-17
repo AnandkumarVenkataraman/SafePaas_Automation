@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Value -SCIM_PKG_Revoke_Me_dc2f4c</name>
+   <tag></tag>
+   <elementGuidId>4bb526fd-da4e-418a-b915-64f5dce4d7c9</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_UPDATE_USER_OBJECT_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_UPDATE_USER_OBJECT_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Object for Role Assignment update&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>d9eecea2-34f8-4785-b0e6-a7dce074be9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_UPDATE_USER_OBJECT_ID</value>
+      <webElementGuid>2ad86a88-c098-476f-be7a-7db77b7fddc0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_UPDATE_USER_OBJECT_ID</value>
+      <webElementGuid>0bece707-f074-49ec-8ea9-e4531e321e99</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>ba751f9f-3f33-41b2-bb94-05c44e9817bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>abd548e5-75ad-45a4-be99-8aef51242e1e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>b86023eb-2b28-4f3f-a989-ec9f5b2bd2de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Update_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Assign_Members
+</value>
+      <webElementGuid>77889b1e-81bc-4a04-9786-baa1cf4fce61</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_UPDATE_USER_OBJECT_ID&quot;)</value>
+      <webElementGuid>0eff2511-1ebd-458e-8335-4a53413928b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>a72d786a-674e-4b7a-9d31-4084d15db92e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_UPDATE_USER_OBJECT_ID']</value>
+      <webElementGuid>3f40c349-c95c-4342-8749-9c9c3a057a77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_UPDATE_USER_OBJECT_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>84518bd7-f40b-449c-8353-4dcb32009350</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Object for Role Assignment update'])[1]/following::select[1]</value>
+      <webElementGuid>7c59c96e-7ae6-43ad-b433-5c15969e3552</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No'])[2]/following::select[1]</value>
+      <webElementGuid>b6f77ad0-bd6a-4712-a4d9-c2db390c346f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Deactivate User Enabled'])[1]/preceding::select[1]</value>
+      <webElementGuid>23865967-906f-4859-9f21-e8efdad8f86b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yes'])[3]/preceding::select[1]</value>
+      <webElementGuid>52f0cf2b-0904-45b2-a325-59b96c2fc261</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>ef9b6b18-5043-40e2-aa8d-3c5b319f1eb7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_UPDATE_USER_OBJECT_ID' and @name = 'P42_UPDATE_USER_OBJECT_ID' and (text() = '- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Update_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Assign_Members
+' or . = '- Select a Value -
+SCIM_PKG_Revoke_Members
+SCIM_PKG_Update_User
+SCIM_PKG_Deactivate_User
+SCIM_PKG_Assign_Members
+')]</value>
+      <webElementGuid>99934a4f-264f-4feb-9689-22900df1371c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

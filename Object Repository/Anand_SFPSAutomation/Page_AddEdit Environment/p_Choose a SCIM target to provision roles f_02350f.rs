@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Choose a SCIM target to provision roles f_02350f</name>
+   <tag></tag>
+   <elementGuidId>f01fcff6-c144-41f0-99a2-b0cfb9a1aeb5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='R578000000000001']/div[2]/div[2]/p</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>p</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Choose a SCIM target to provision roles for this environment through SCIM. Leave&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>478e590b-3be9-43f6-9aca-72bc1fda7773</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Choose a SCIM target to provision roles for this environment through SCIM. Leave the target on &quot;Legacy API (no SCIM)&quot; to keep using the Create / Update / Deactivate objects above.</value>
+      <webElementGuid>03641b49-d928-456f-8fb6-b2349f1b51bf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;R578000000000001&quot;)/div[@class=&quot;t-Region-bodyWrap&quot;]/div[@class=&quot;t-Region-body&quot;]/p[1]</value>
+      <webElementGuid>2d1aeb44-97b6-43a1-85e2-920a00d63e50</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>011c0991-dfab-4b06-8d62-f5bcf50b8a93</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='R578000000000001']/div[2]/div[2]/p</value>
+      <webElementGuid>8bb8b167-ba62-4480-9d8e-6c9ad8161496</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Provisioning'])[1]/following::p[1]</value>
+      <webElementGuid>6e50f12f-8459-4511-80de-d4212ad7e898</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[2]/following::p[1]</value>
+      <webElementGuid>13c5f8e5-4f33-4467-9464-09728a8f8754</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Target'])[1]/preceding::p[1]</value>
+      <webElementGuid>48797cc6-71c4-4ac1-911a-b57856d8cf4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Datasource'])[1]/preceding::p[1]</value>
+      <webElementGuid>fd65743a-71ff-4616-89dd-829be2686f15</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Choose a SCIM target to provision roles for this environment through SCIM. Leave the target on &quot;Legacy API (no SCIM)&quot; to keep using the Create / Update / Deactivate objects above.']/parent::*</value>
+      <webElementGuid>19d0571b-ba28-4462-b0c3-d92942201e9e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//p</value>
+      <webElementGuid>176eb404-d726-4668-8fe0-d46fa2066683</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Choose a SCIM target to provision roles for this environment through SCIM. Leave the target on &quot;Legacy API (no SCIM)&quot; to keep using the Create / Update / Deactivate objects above.' or . = 'Choose a SCIM target to provision roles for this environment through SCIM. Leave the target on &quot;Legacy API (no SCIM)&quot; to keep using the Create / Update / Deactivate objects above.')]</value>
+      <webElementGuid>c5b7c309-b8c7-47dd-9832-35135b6e8b3c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

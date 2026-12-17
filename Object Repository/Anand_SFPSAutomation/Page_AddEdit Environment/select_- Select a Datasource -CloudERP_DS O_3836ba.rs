@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Select a Datasource -CloudERP_DS O_3836ba</name>
+   <tag></tag>
+   <elementGuidId>9b7db1e9-fc15-4f04-bfd7-4a3177fe27b5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P42_SCIM_DS_ID']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P42_SCIM_DS_ID</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;SCIM Datasource&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>35a8ae17-4098-49bb-98ed-32738ee9f5e1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P42_SCIM_DS_ID</value>
+      <webElementGuid>f25ee22e-f9e1-44cf-ba15-5b8ddf3913dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P42_SCIM_DS_ID</value>
+      <webElementGuid>3bbf6172-39de-4404-a7ab-03d001b4703c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>c3e77b77-82e9-43fc-b0ef-c35c4f8c9f38</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>871d8168-652b-4184-bac5-9f8bf1f1335e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>73d4b3bd-0e20-4592-bee5-d5edd25be9a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Select a Datasource -
+CloudERP_DS [OAuth 2.0]
+</value>
+      <webElementGuid>c93c2d22-8371-44be-b1a0-9ee0b176315c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P42_SCIM_DS_ID&quot;)</value>
+      <webElementGuid>571184bf-72c4-4fe5-a6e6-8d89c5175cd0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/Anand_SFPSAutomation/Page_AddEdit Environment/iframe</value>
+      <webElementGuid>1e3c5f22-fb87-4fb9-9f36-b12fdcf6af10</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P42_SCIM_DS_ID']</value>
+      <webElementGuid>f1f686ca-7e57-4ce9-88af-abe3b31cbfe6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P42_SCIM_DS_ID_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>998dd634-c38d-4281-a1d8-4bf2b63f71b1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Datasource'])[1]/following::select[1]</value>
+      <webElementGuid>fb68f374-4b09-43c5-ae76-1454df91d478</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Target'])[1]/following::select[2]</value>
+      <webElementGuid>37717977-9977-4dab-9929-96db111682fd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM System ID'])[1]/preceding::select[1]</value>
+      <webElementGuid>b36ab2c2-185f-46c9-a50d-07256406fea5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SCIM Base URI'])[1]/preceding::select[1]</value>
+      <webElementGuid>3d28e265-1b1b-4732-885e-cfa6196a7a00</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div/div[2]/div[2]/div/div[2]/div/div/div[2]/div/select</value>
+      <webElementGuid>1c781719-602b-41f4-9f4e-4f610ef68643</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P42_SCIM_DS_ID' and @name = 'P42_SCIM_DS_ID' and (text() = '- Select a Datasource -
+CloudERP_DS [OAuth 2.0]
+' or . = '- Select a Datasource -
+CloudERP_DS [OAuth 2.0]
+')]</value>
+      <webElementGuid>7de93f94-190d-4659-8fc4-787663d63108</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
