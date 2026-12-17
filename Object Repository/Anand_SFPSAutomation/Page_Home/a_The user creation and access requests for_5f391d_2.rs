@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_The user creation and access requests for_5f391d_2</name>
+   <tag></tag>
+   <elementGuidId>b142f69f-10d6-4f6f-8190-553e9e09600e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='163106069659422927']/tbody/tr[2]/td[5]/a[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a:nth-of-type(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;The user creation and access requests for the user \&quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)\&quot; have been submitted for approval.&quot;i] >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>86ccf413-9bcf-4785-a37a-135e6e037a87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>f?p=1200:23:13770295501363::::P23_URLC:D5B1669562547C147371075547AA7875</value>
+      <webElementGuid>64bb6831-dba8-458d-88ea-803489ad1a5b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>The user creation and access requests for the user &quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)&quot; have been submitted for approval.</value>
+      <webElementGuid>6131c9ff-7955-49dc-8d2f-6238eb61648d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;163106069659422927&quot;)/tbody[1]/tr[2]/td[@class=&quot;u-tL&quot;]/a[2]</value>
+      <webElementGuid>2fa35e83-502b-4242-bd30-e08983ce4513</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='163106069659422927']/tbody/tr[2]/td[5]/a[2]</value>
+      <webElementGuid>cba91be3-b5fe-4760-a302-ebd3163240fd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'The user creation and access requests for the user &quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)&quot; have been submitted for approval.')]</value>
+      <webElementGuid>397789f2-2d7f-4ba5-813f-f61dbbc02188</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Primary Owner'])[1]/following::a[2]</value>
+      <webElementGuid>8c17efe0-77d9-4211-a6dc-bc085fe14a85</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Create User and Access Request'])[1]/following::a[2]</value>
+      <webElementGuid>1f77f93d-17f0-4aac-8616-9e10490ffb16</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[1]/preceding::a[1]</value>
+      <webElementGuid>46485be2-8dfa-4fe5-9915-38e3d905d770</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='-'])[2]/preceding::a[1]</value>
+      <webElementGuid>9238df0c-eb67-49e5-befb-4e343a7bcf1c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='The user creation and access requests for the user &quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)&quot; have been submitted for approval.']/parent::*</value>
+      <webElementGuid>f14dbc69-c1ee-49fc-85bf-278c96e0e78f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'f?p=1200:23:13770295501363::::P23_URLC:D5B1669562547C147371075547AA7875')]</value>
+      <webElementGuid>0443ce17-5748-4373-9c74-d0eb4a065a15</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a[2]</value>
+      <webElementGuid>e7018aea-28e9-4e4c-9187-54ec569e946f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'f?p=1200:23:13770295501363::::P23_URLC:D5B1669562547C147371075547AA7875' and (text() = 'The user creation and access requests for the user &quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)&quot; have been submitted for approval.' or . = 'The user creation and access requests for the user &quot;JeanLouis18 Damais18 (JeanLouis18.babu18@safepaas.com)&quot; have been submitted for approval.')]</value>
+      <webElementGuid>5665ec77-ffb4-499f-bb38-c5d0a3a3b81b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
