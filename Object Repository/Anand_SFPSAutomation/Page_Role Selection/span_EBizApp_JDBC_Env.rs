@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_EBizApp_JDBC_Env</name>
+   <tag></tag>
+   <elementGuidId>ff32c739-4a0e-4f8b-88ff-9a96189c6314</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[4]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(4) > span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;EBizApp_JDBC_Env&quot;i >> nth=1</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>abee4701-69db-4c84-95a0-268f11019fb2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>EBizApp_JDBC_Env</value>
+      <webElementGuid>56b6e35e-8cb0-4eaf-914e-d049b0d01c40</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;prPreview&quot;)/div[@class=&quot;t-Region-bodyWrap&quot;]/div[@class=&quot;t-Region-body&quot;]/a-dynamic-content[1]/div[4]/span[1]</value>
+      <webElementGuid>4b1d7c20-3259-49ec-ba9b-0d7030f5a3e5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[4]/span</value>
+      <webElementGuid>c3473468-0125-4bd7-bea2-a57ce4d233c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OCI_ROLE4'])[1]/following::span[1]</value>
+      <webElementGuid>9357a1b5-81d1-43cf-a6bc-98b336f9ada6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='CloudERP_Env1'])[2]/following::span[2]</value>
+      <webElementGuid>f7e7c681-98a7-494b-91b8-aced63dab75e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OINFO_SU_VPM_USD - Order Information Super User, Vision Project Manufacturing USD'])[1]/preceding::span[1]</value>
+      <webElementGuid>ad92ffdb-528a-49cf-9313-62a4a628fcd0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBizApp_JDBC_Env'])[2]/preceding::span[2]</value>
+      <webElementGuid>5adacc20-816a-4c80-a1f7-cba4e1fe6449</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/span</value>
+      <webElementGuid>e05e3f43-589a-46b0-9ce8-3af18beb9240</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'EBizApp_JDBC_Env' or . = 'EBizApp_JDBC_Env')]</value>
+      <webElementGuid>01fe58d5-d14a-4b0a-8416-632689264e86</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

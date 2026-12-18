@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_CloudERP_Env1</name>
+   <tag></tag>
+   <elementGuidId>b838a406-4a22-4e48-ab86-64c7360a8a4a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[2]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a-dynamic-content > div:nth-of-type(2) > span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;CloudERP_Env1&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>f611ff33-6a29-449a-b83c-503b58852a41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>CloudERP_Env1</value>
+      <webElementGuid>77e5dc68-c3eb-4a7b-bf68-e35aeb8f8c2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;prPreview&quot;)/div[@class=&quot;t-Region-bodyWrap&quot;]/div[@class=&quot;t-Region-body&quot;]/a-dynamic-content[1]/div[2]/span[1]</value>
+      <webElementGuid>e38794b9-cd28-4450-8c0b-cccb43a015c4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[2]/span</value>
+      <webElementGuid>fd5a7c9f-b1bb-4e71-b3e9-218055da9c3d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Contained Roles:'])[1]/following::span[1]</value>
+      <webElementGuid>0de7d5e1-83c7-4498-813a-e0cdfac591f1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='people role preview'])[1]/following::span[2]</value>
+      <webElementGuid>5f34b34d-11a1-4c1d-913c-77612955cb5c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OCI_ROLE3'])[1]/preceding::span[1]</value>
+      <webElementGuid>abb83d0d-c3f9-43f5-af8f-3c65c43add32</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='CloudERP_Env1'])[2]/preceding::span[2]</value>
+      <webElementGuid>d939f97d-4dac-48a8-acc9-a2ab8b53915b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='CloudERP_Env1']/parent::*</value>
+      <webElementGuid>2dd71669-2be5-4448-acb9-6606435e7c29</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a-dynamic-content/div[2]/span</value>
+      <webElementGuid>67af5f79-cae1-4538-a6f7-5ac8b390ec82</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'CloudERP_Env1' or . = 'CloudERP_Env1')]</value>
+      <webElementGuid>83d323eb-e81d-4fdd-8ad2-20bd3ab63d30</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h1_Entitlements CLOUDERP_EBS_PEOPLEROLE</name>
+   <tag></tag>
+   <elementGuidId>530fb28e-aec4-46ce-bd70-62747ff85835</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//h1[@id='ui-id-1']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#ui-id-1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=heading[name=&quot;Entitlements: CLOUDERP_EBS_PEOPLEROLE&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h1</value>
+      <webElementGuid>4bfdaf9a-ecdc-4e76-b531-e08e79f864dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ui-id-1</value>
+      <webElementGuid>7afd15de-aff7-4025-8c47-1a7f05f626eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>ui-dialog-title</value>
+      <webElementGuid>0072d929-6899-4a5e-baa7-fb069b0642a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-roledescription</name>
+      <type>Main</type>
+      <value>Dialog Title</value>
+      <webElementGuid>8de41012-2f82-40eb-b04e-0243887129b6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Entitlements: CLOUDERP_EBS_PEOPLEROLE</value>
+      <webElementGuid>5dfed586-41ac-41f6-96ae-6f4d1e19a7c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;ui-id-1&quot;)</value>
+      <webElementGuid>55e4c6fe-c16c-479e-8a04-e9942d8b8180</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h1[@id='ui-id-1']</value>
+      <webElementGuid>f7044858-9dd4-4544-a80a-1bc1ac4ab4aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//body[@id='t_PageBody']/div[4]/div/h1</value>
+      <webElementGuid>86213989-d5e3-4f15-b769-d8a33040d4c1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Documentation'])[1]/following::h1[1]</value>
+      <webElementGuid>8a568918-9373-41c4-b4e7-b4f6f925e1eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Support'])[1]/following::h1[1]</value>
+      <webElementGuid>e1245146-bbe0-4a47-a1a5-2135ecc264eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='People Role Entitlements'])[1]/preceding::h1[1]</value>
+      <webElementGuid>b84cff9e-af11-44b8-9700-b77c34af85ca</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Go'])[2]/preceding::h1[1]</value>
+      <webElementGuid>c2eb3253-13cd-41b9-b9ff-0dffe3113972</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Entitlements: CLOUDERP_EBS_PEOPLEROLE']/parent::*</value>
+      <webElementGuid>d17c0763-bde7-47bc-ad6f-50e9537a7b81</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/h1</value>
+      <webElementGuid>e254f33f-5903-4b14-8099-2894fdb18f4a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h1[@id = 'ui-id-1' and (text() = 'Entitlements: CLOUDERP_EBS_PEOPLEROLE' or . = 'Entitlements: CLOUDERP_EBS_PEOPLEROLE')]</value>
+      <webElementGuid>589b68a6-96be-48a7-8178-551f18209842</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

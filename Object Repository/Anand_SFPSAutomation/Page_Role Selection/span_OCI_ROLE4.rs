@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_OCI_ROLE4</name>
+   <tag></tag>
+   <elementGuidId>c98b6f1a-af5d-4a45-bcb9-580277a303c3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[3]/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div:nth-of-type(3) > span:nth-of-type(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#prPreview >> internal:text=&quot;OCI_ROLE4&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>a2888080-1bd6-4f0a-922c-b32b30f0a217</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>OCI_ROLE4</value>
+      <webElementGuid>a81c4e88-a2d4-47c8-b5a8-fcdcd71ce87e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;prPreview&quot;)/div[@class=&quot;t-Region-bodyWrap&quot;]/div[@class=&quot;t-Region-body&quot;]/a-dynamic-content[1]/div[3]/span[2]</value>
+      <webElementGuid>463a793b-f76e-43aa-83a0-62fe5672ab05</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='prPreview']/div[2]/div[2]/a-dynamic-content/div[3]/span[2]</value>
+      <webElementGuid>976f1a44-1da1-42a8-9ac2-a1a778283e35</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='CloudERP_Env1'])[2]/following::span[1]</value>
+      <webElementGuid>76997877-24e6-4e50-9860-c1de365a934e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OCI_ROLE3'])[1]/following::span[2]</value>
+      <webElementGuid>d38d2b2e-2421-42b2-8706-b9b5e4360bc2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='EBizApp_JDBC_Env'])[1]/preceding::span[1]</value>
+      <webElementGuid>390dc777-6baa-4c77-b63f-6929a209bb90</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='OINFO_SU_VPM_USD - Order Information Super User, Vision Project Manufacturing USD'])[1]/preceding::span[2]</value>
+      <webElementGuid>3f05e4f0-5c24-42e2-aab6-bc083c15b9f2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='OCI_ROLE4']/parent::*</value>
+      <webElementGuid>1bc29e70-7aaf-4634-99ee-ad5f8cf5d7bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/span[2]</value>
+      <webElementGuid>c770bd80-5a5b-4463-85c5-c7fc11ff2b48</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'OCI_ROLE4' or . = 'OCI_ROLE4')]</value>
+      <webElementGuid>66701a2d-5c95-42f1-905d-a6d44dac23ad</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

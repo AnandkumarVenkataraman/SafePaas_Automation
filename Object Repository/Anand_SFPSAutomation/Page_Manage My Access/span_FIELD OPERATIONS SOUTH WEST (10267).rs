@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_FIELD OPERATIONS SOUTH WEST (10267)</name>
+   <tag></tag>
+   <elementGuidId>3a75a6cd-1090-48ca-a819-c8196123dfa8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='P114_DEPARTMENT_DISPLAY']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P114_DEPARTMENT_DISPLAY</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;FIELD OPERATIONS SOUTH WEST (10267)&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>00fc5687-b810-46b7-82ba-61f5025ce9c5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P114_DEPARTMENT_DISPLAY</value>
+      <webElementGuid>2255fbb1-d204-4c52-99a5-47f699d15587</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>display_only apex-item-display-only</value>
+      <webElementGuid>7d027430-8fda-4dcc-882f-c68c042a8536</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-escape</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>0d15fff8-26ca-49a1-9339-843718d33070</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>FIELD OPERATIONS SOUTH WEST (10267)</value>
+      <webElementGuid>536c0d75-ae8b-4f18-ac2e-2f429e4ed183</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P114_DEPARTMENT_DISPLAY&quot;)</value>
+      <webElementGuid>e05c9a77-7319-4e37-a9ce-406fdcf92361</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//span[@id='P114_DEPARTMENT_DISPLAY']</value>
+      <webElementGuid>a210d696-ac22-4d2f-a8a9-c84875587e9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P114_DEPARTMENT_CONTAINER']/div[2]/div/span</value>
+      <webElementGuid>a48365af-acf7-4f42-96a2-8af0e4def09d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Department'])[1]/following::span[1]</value>
+      <webElementGuid>3294bcc7-b8f0-4893-985f-b309b75e6507</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Joseph'])[1]/following::span[2]</value>
+      <webElementGuid>124015be-1309-41c3-8196-bad1c8520811</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Manager Last Name'])[1]/preceding::span[2]</value>
+      <webElementGuid>80aac968-25b0-43db-8d2c-d8b39006e36e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Carey'])[1]/preceding::span[2]</value>
+      <webElementGuid>e1a672cf-ad95-40da-842c-a966a928c63b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='FIELD OPERATIONS SOUTH WEST (10267)']/parent::*</value>
+      <webElementGuid>a7c4d572-d205-45b4-8e3b-e377d74d7b71</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div/div/div[2]/div/span</value>
+      <webElementGuid>c9759164-dd79-4a73-b335-4bc5e0bf514a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[@id = 'P114_DEPARTMENT_DISPLAY' and (text() = 'FIELD OPERATIONS SOUTH WEST (10267)' or . = 'FIELD OPERATIONS SOUTH WEST (10267)')]</value>
+      <webElementGuid>aa01ee58-551b-4680-8449-bc438dff1694</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
