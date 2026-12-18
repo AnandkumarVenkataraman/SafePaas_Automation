@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_- Please select one -CloudERP_Env1Co_ab1612</name>
+   <tag></tag>
+   <elementGuidId>c9d3612a-ae08-44c0-9ed7-d4d0ec2e8f6c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='P37_ENVIRONMENT']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P37_ENVIRONMENT</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#P37_ENVIRONMENT</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>b3e14d40-84ef-4b9a-aa6b-4ee9cdf1a6b1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>P37_ENVIRONMENT</value>
+      <webElementGuid>c2ee5544-5082-482b-b108-9b712df9c8c7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>P37_ENVIRONMENT</value>
+      <webElementGuid>e3cabfb9-5639-4c6c-83da-f6993b297dbf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>selectlist apex-item-select</value>
+      <webElementGuid>97459254-07db-4b97-a6b8-8f78e0136097</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-native-menu</name>
+      <type>Main</type>
+      <value>false</value>
+      <webElementGuid>1c3ab3ea-2120-4014-97bd-1a1f218d28fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>size</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>c16322a1-7083-460a-8e8f-103d7bf80365</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>- Please select one -
+CloudERP_Env1
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_SFP1055_ENV
+Z_TEST_ENV3
+</value>
+      <webElementGuid>44e1594c-ef16-4751-9637-f18c1c4a92b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P37_ENVIRONMENT&quot;)</value>
+      <webElementGuid>bfbf6440-20bd-4883-be0b-c9727137fcad</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='P37_ENVIRONMENT']</value>
+      <webElementGuid>3e04b376-02a2-430c-9459-a51783d7357e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P37_ENVIRONMENT_CONTAINER']/div[2]/div/select</value>
+      <webElementGuid>3ce9da2a-ae33-4bd4-94ae-25c16b21e54b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[5]/following::select[1]</value>
+      <webElementGuid>84b3b865-08e1-4761-b85f-512ba8ead852</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Value Required)'])[6]/preceding::select[1]</value>
+      <webElementGuid>346607ce-0901-4faa-a11d-aa8187f11c94</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/div[2]/div/select</value>
+      <webElementGuid>5a685d24-3bfc-41e1-85f8-a1f0a7819741</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'P37_ENVIRONMENT' and @name = 'P37_ENVIRONMENT' and (text() = '- Please select one -
+CloudERP_Env1
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_SFP1055_ENV
+Z_TEST_ENV3
+' or . = '- Please select one -
+CloudERP_Env1
+Coupa_Env1
+EBizApp_JDBC_Env
+EBiz_SFTP
+EIA-391_IDM
+JDE_Env
+JDE_TEST
+SAP_DEMO
+SAP_ECC
+SAP_S4HANA
+SAP_SCIM_API
+SAP_SCIM_API_2
+SAP_SCIM_API_3
+SFDC_Env1
+SFDC_Env2
+SFTP_Env2
+Test_Environment3_Hybris
+TEST_JDE92_ENV
+WorkDayEnv_3
+WorkDay_Env
+WorkDay_NewEnv
+Z1639_NEv1
+ZtestCoupa2
+Z_1639_BUG_eNv
+Z_Coupav2
+Z_DPS112_4a
+Z_DPS112_Env1
+Z_DPS112_Env2
+Z_DPS112_Env3
+Z_DPS112_Env3a
+Z_DPS112_IDS
+Z_DPS112_IDS_2
+Z_DPS112_Kyriba
+Z_DPS112_WorkDay1
+Z_DPS112_WorkDay2
+Z_DPS112_WorkDay_4a
+Z_EBS_TEST2
+Z_EBS_TestEnv.
+Z_KAT_Automated1560
+Z_SFP1055_ENV
+Z_TEST_ENV3
+')]</value>
+      <webElementGuid>5a4fa403-6e91-466b-8c41-c27450cbf4ec</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_SMCFADDE - Stacy Mcfadden_a-Icon icon-_974cc8</name>
+   <tag></tag>
+   <elementGuidId>c5e32706-9c03-4216-a1fb-d1d43bab7299</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='P114_USER_LIST_CONTAINER']/div[2]/div/div/ul/li/span/button/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.a-Icon.icon-multi-remove</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Remove SMCFADDE - Stacy Mcfadden&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>e706bc5a-0496-4b4d-ae7f-24cc0c39a31c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-Icon icon-multi-remove</value>
+      <webElementGuid>6b1cccc9-61d7-4604-9bf0-09cd6047899e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P114_USER_LIST_CONTAINER&quot;)/div[@class=&quot;t-Form-inputContainer col col-4&quot;]/div[@class=&quot;t-Form-itemWrapper&quot;]/div[@class=&quot;apex-item-group apex-item-group--popup-lov&quot;]/ul[@class=&quot;apex-item-multi is-focused&quot;]/li[@class=&quot;apex-item-multi-item&quot;]/span[1]/button[@class=&quot;apex-item-multi-remove&quot;]/span[@class=&quot;a-Icon icon-multi-remove&quot;]</value>
+      <webElementGuid>b23f10cc-c288-4db0-8fc2-74591c22d2bf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='P114_USER_LIST_CONTAINER']/div[2]/div/div/ul/li/span/button/span</value>
+      <webElementGuid>35c65466-d5ec-4454-adc0-1044e4c98f46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/button/span</value>
+      <webElementGuid>aeede2a4-9b44-47eb-acc3-41499a1f5303</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

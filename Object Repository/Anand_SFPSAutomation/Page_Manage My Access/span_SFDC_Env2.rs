@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_SFDC_Env2</name>
+   <tag></tag>
+   <elementGuidId>fa6441d3-99db-4892-baa3-0bfac6ed15fa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='eia411-badges']/div/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#eia411-badges > div > span:nth-of-type(2)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;● SFDC_Env2&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>8241e4b1-52aa-4876-b094-6473a2961975</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>● SFDC_Env2</value>
+      <webElementGuid>6113bffc-851f-4fa8-a160-bc767a19c368</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;eia411-badges&quot;)/div[1]/span[2]</value>
+      <webElementGuid>8f11053e-173b-4faa-b42d-46ddfbcd963b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='eia411-badges']/div/span[2]</value>
+      <webElementGuid>d51c6246-1f77-466b-a998-4e91782eecc5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='● CloudERP_Env1'])[1]/following::span[1]</value>
+      <webElementGuid>d1b36625-578a-412f-8cf4-7e9f0d09aa13</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='User Has Access To'])[1]/following::span[2]</value>
+      <webElementGuid>aa53e6a2-55b9-49ec-9243-5fe1176a3a42</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pending Access Setup'])[1]/preceding::span[1]</value>
+      <webElementGuid>f58009ba-6982-4c53-874e-93c410b0482d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='◯ EBizApp_JDBC_Env'])[1]/preceding::span[1]</value>
+      <webElementGuid>94c5baf0-ace7-40e6-b813-65f083e92cc3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='● SFDC_Env2']/parent::*</value>
+      <webElementGuid>95789a53-71fd-4bba-95ea-61893022bc56</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a-unsafe-html/div/div/span[2]</value>
+      <webElementGuid>976cd6c3-72f8-460e-9a79-07ec239e7ec7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '● SFDC_Env2' or . = '● SFDC_Env2')]</value>
+      <webElementGuid>1a8fd258-a6ba-49e2-8a13-6cff8fb29d8f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
