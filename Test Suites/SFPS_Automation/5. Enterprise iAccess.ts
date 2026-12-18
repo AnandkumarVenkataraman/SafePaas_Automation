@@ -15,7 +15,7 @@
       <guid>7dc28700-3feb-49d2-8c16-1cd07926de17</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/Enterprise iAccess/EIA-432 SCIM 2.0/1. EIA Setups</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/Enterprise iAccess/EIA Main/1. EIA Setups</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -43,7 +43,7 @@
       <guid>82615d87-4991-464b-bab2-76e760a88a5a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/Enterprise iAccess/EIA-432 SCIM 2.0/8. Dashboard</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/Enterprise iAccess/EIA Main/8. Dashboard</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
 </TestSuiteEntity>
