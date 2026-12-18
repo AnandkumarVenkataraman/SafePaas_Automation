@@ -15,35 +15,35 @@
       <guid>24d0c6a5-ec54-4f2d-9bfc-f5270ec15fb2</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/1. Manage Object - Use Snapshot</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/1. Manage Object - Use Snapshot</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>a19b5a40-1ad7-4e60-ba56-a374e77896dc</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/2. Manage Object - Use Triggers</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/2. Manage Object - Use Triggers</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>bf394cb5-2ac2-44cd-b98e-661e86eb5496</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/3. Manage Object - Transformation Rule</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/3. Manage Object - Transformation Rule</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>5ea7bfe3-9fe1-4e54-bf54-63de655cb286</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/4. Manage Object - View Sample</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/4. Manage Object - View Sample</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>20b31ddb-6644-409c-aef2-6cb72aab2681</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/5. Manage Object Set</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/5. Manage Object Set</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -64,7 +64,7 @@
       <guid>d93dae4d-1db1-4edf-8e8f-a8388412bf1d</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/6. Snapshot Extract - Change Level</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/6. Snapshot Extract - Change Level</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -78,7 +78,7 @@
       <guid>ce9fe14b-124a-420f-89db-bb1dbdf17747</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/7. Snapshot Extract - Consolidated Level</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/7. Snapshot Extract - Consolidated Level</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
@@ -246,42 +246,42 @@
       <guid>6521acac-9d1c-4965-9cd9-503c24573202</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/8. Manage Roles</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/8. Manage Roles</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>9bcdfcb6-b869-48fa-b810-2e82a39319f8</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/9. Assign Roles</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/9. Assign Roles</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>6ee0c2eb-52eb-4315-9156-3fc9e75d58e5</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/10. Security</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/10. Security</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>1c2461c8-3b96-49fc-a94a-71da2d85c3f7</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/11. Manage Snapshot</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/11. Manage Snapshot</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>ffcc8cbb-ed99-4647-a82f-6e7d8d8ee63a</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/12. DPS-135 DataPaaS - Add Snapshot Details for Completed snapshots, similar to available in DataProbe</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/12. DPS-135 DataPaaS - Add Snapshot Details for Completed snapshots, similar to available in DataProbe</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
       <guid>fbc0e1ef-9c85-41d0-84be-48d25cb36e85</guid>
       <isReuseDriver>false</isReuseDriver>
       <isRun>true</isRun>
-      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/DPS_MTP/13. Synchronization</testCaseId>
+      <testCaseId>Test Cases/SFPSAutomation/DataPaaS/Obsolete Ignore/13. Synchronization</testCaseId>
       <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
    </testCaseLink>
    <testCaseLink>
